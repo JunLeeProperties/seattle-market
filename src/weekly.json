@@ -184,5 +184,73 @@
    "canceled_expired": "Listing Canceled + Listing Expired",
    "period": "Assumed next weekly period after 2026-11-09–2026-11-16; counts supplied by Jun on 2026-11-23"
   }
+ },
+ {
+  "start": "2026-11-23",
+  "end": "2026-11-30",
+  "King": [
+   136,
+   310,
+   241,
+   201,
+   270
+  ],
+  "Snohomish": [
+   68,
+   173,
+   112,
+   127,
+   87
+  ],
+  "Pierce": [
+   86,
+   231,
+   173,
+   172,
+   86
+  ],
+  "source_status_counts": {
+   "King": {
+    "First Look": 24,
+    "Active": 136,
+    "Back On Market": 32,
+    "List Price Reduced": 201,
+    "List Price Increased": 6,
+    "Contingent": 4,
+    "Listing Expired": 64,
+    "Listing Pending": 310,
+    "Listing Sold": 241,
+    "Listing Canceled": 206
+   },
+   "Snohomish": {
+    "First Look": 7,
+    "Active": 68,
+    "Back On Market": 11,
+    "List Price Reduced": 127,
+    "List Price Increased": 8,
+    "Contingent": 4,
+    "Listing Expired": 23,
+    "Listing Pending": 173,
+    "Listing Sold": 112,
+    "Listing Canceled": 64
+   },
+   "Pierce": {
+    "First Look": 16,
+    "Active": 86,
+    "Back On Market": 25,
+    "List Price Reduced": 172,
+    "List Price Increased": 2,
+    "Contingent": 12,
+    "Listing Expired": 17,
+    "Listing Pending": 231,
+    "Listing Sold": 173,
+    "Listing Canceled": 69
+   }
+  },
+  "definitions": {
+   "new_listings": "Active only; First Look and Back On Market excluded",
+   "canceled_expired": "Listing Canceled + Listing Expired",
+   "period": "Assumed next weekly period after 2026-11-16–2026-11-23; counts supplied by Jun on 2026-11-30 (pasted in order King, Snohomish, Pierce)"
+  }
  }
 ]

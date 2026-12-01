@@ -682,6 +682,74 @@ const WEEKLY = [
    "canceled_expired": "Listing Canceled + Listing Expired",
    "period": "Assumed next weekly period after 2026-11-09–2026-11-16; counts supplied by Jun on 2026-11-23"
   }
+ },
+ {
+  "start": "2026-11-23",
+  "end": "2026-11-30",
+  "King": [
+   136,
+   310,
+   241,
+   201,
+   270
+  ],
+  "Snohomish": [
+   68,
+   173,
+   112,
+   127,
+   87
+  ],
+  "Pierce": [
+   86,
+   231,
+   173,
+   172,
+   86
+  ],
+  "source_status_counts": {
+   "King": {
+    "First Look": 24,
+    "Active": 136,
+    "Back On Market": 32,
+    "List Price Reduced": 201,
+    "List Price Increased": 6,
+    "Contingent": 4,
+    "Listing Expired": 64,
+    "Listing Pending": 310,
+    "Listing Sold": 241,
+    "Listing Canceled": 206
+   },
+   "Snohomish": {
+    "First Look": 7,
+    "Active": 68,
+    "Back On Market": 11,
+    "List Price Reduced": 127,
+    "List Price Increased": 8,
+    "Contingent": 4,
+    "Listing Expired": 23,
+    "Listing Pending": 173,
+    "Listing Sold": 112,
+    "Listing Canceled": 64
+   },
+   "Pierce": {
+    "First Look": 16,
+    "Active": 86,
+    "Back On Market": 25,
+    "List Price Reduced": 172,
+    "List Price Increased": 2,
+    "Contingent": 12,
+    "Listing Expired": 17,
+    "Listing Pending": 231,
+    "Listing Sold": 173,
+    "Listing Canceled": 69
+   }
+  },
+  "definitions": {
+   "new_listings": "Active only; First Look and Back On Market excluded",
+   "canceled_expired": "Listing Canceled + Listing Expired",
+   "period": "Assumed next weekly period after 2026-11-16–2026-11-23; counts supplied by Jun on 2026-11-30 (pasted in order King, Snohomish, Pierce)"
+  }
  }
 ];
 const WKL=()=>LANG==='en'?['New listings','Pending','Closed sales','Price reductions','Canceled / expired']:['신규 매물','펜딩','거래 완료','가격 인하','취소·만료'];
@@ -689,14 +757,14 @@ const WKL=()=>LANG==='en'?['New listings','Pending','Closed sales','Price reduct
 let NOTES = {
  "_안내": "따옴표(\") 안의 글을 고치면 웹페이지에 반영됩니다. overview는 전체 시장 의견이며, areas.<도시ID>.jun_memo는 지역별 자유 형식 의견입니다. 매수·매도 구분 없이 문단을 쓰고, 문단 사이는 줄을 두 번 바꿉니다. 아직 작성하지 않은 지역의 jun_memo는 빈 문자열(\"\")로 둡니다. 빈칸에는 자동 초안을 표시하지 않습니다. 영어는 en.overview와 en.areas 안에 같은 구조로 있습니다.",
  "weekly": {
-  "title": "연말에 매물을 거두는 셀러는 늘었지만, 계약은 이어지고 있습니다",
+  "title": "추수감사절 주간, 신규 매물은 절반으로 줄었지만 펜딩은 신규의 두 배를 넘었습니다",
   "paragraphs": [
-   "이번 주에는 세 카운티 모두 거래 완료가 지난주보다 30% 넘게 늘었습니다. 킹카운티 32.1%, 스노호미시 30.6%, 피어스 33.1% 증가입니다. 가격 인하 건수도 세 곳 모두 줄었는데, 스노호미시가 30.8%로 가장 크게 줄었고 킹카운티 12.5%, 피어스 13.0% 감소입니다.",
-   "이번 회사 브리핑에서는 지금 시장을 두 가지 모습이 함께 나타나는 시기로 설명했습니다. 연말을 맞아 매물을 거두는 셀러가 빠르게 늘고 가격 인하도 이어지고 있지만, 시장이 무너진다기보다 1월에 다시 내놓으려는 일시적인 철회가 많다는 분석이었어요. 실제로 킹카운티의 취소·만료는 이번 주 7.2% 늘었습니다.",
-   "작년과 다른 점도 있습니다. 회사 자료로는 작년 이맘때 추수감사절 직전에 신규 매물이 크게 줄었던 것과 달리, 올해는 감소 폭이 약 5.7%로 완만했다고 합니다. 이번 주 신규 매물은 킹카운티가 10.8% 줄었고, 스노호미시는 9.8%, 피어스는 25.5% 늘었습니다. 세 곳 모두 펜딩이 신규 매물보다 많았습니다.",
-   "지역별로는 분위기가 꽤 갈립니다. 이스트사이드는 매물이 줄면서 가격이 잘 버티는 편이고, 피어스는 회사 자료 기준으로 가격과 거래가 작년보다 오른 흐름입니다. 반면 스노호미시는 팔리기까지 시간이 길어진 대신, 상대적으로 구매 부담이 덜한 시장으로 보고 있습니다. 바이어분들은 지금 나와 있는 집 중 가격을 이미 조정한 집이 있는지, 셀러분들은 1월에 다시 내놓을지 지금 이어갈지를 지역 흐름에 맞춰 정하시면 좋겠습니다."
+   "추수감사절(11월 26일)이 낀 이번 주에는 세 카운티 모두 다섯 가지 지표가 지난주보다 줄었습니다. 가장 크게 줄어든 건 신규 매물로, 킹카운티 54.4%, 스노호미시 53.4%, 피어스 51.4% 감소해 세 곳 모두 지난주의 절반 아래로 내려왔습니다.",
+   "펜딩은 지역마다 차이가 컸습니다. 스노호미시(8.9%)와 피어스(8.7%)는 한 자릿수 감소에 그쳤고, 킹카운티는 27.9% 줄었습니다. 그래도 세 곳 모두 펜딩이 신규 매물의 2배를 넘었습니다. 킹카운티는 2.3배, 스노호미시 2.5배, 피어스 2.7배입니다.",
+   "거래 완료는 킹카운티 33.4%, 스노호미시 22.8%, 피어스 18.8% 줄었습니다. 가격 인하는 킹카운티 47.0%, 피어스 38.6%, 스노호미시 32.8% 감소했고, 취소·만료도 킹카운티 30.6%, 스노호미시 20.9%, 피어스 12.2% 줄었습니다.",
+   "휴일이 낀 한 주의 숫자라 흐름을 판단하기에는 짧습니다. 다음 주 수치와 함께 보시는 게 좋겠습니다."
   ],
-  "source": "11월 16~23일 NWMLS 카운티별 주간 수치(신규 매물은 Active, 취소·만료는 Canceled+Expired)와 공유받은 회사 브리핑을 함께 정리했습니다. 회사 브리핑의 수치는 비교 기간·대상이 주간 표와 다를 수 있습니다."
+  "source": "11월 23~30일 NWMLS 카운티별 주간 수치입니다. 신규 매물은 Active, 취소·만료는 Canceled+Expired로 집계했습니다."
  },
  "areas": {
   "King": {
@@ -956,14 +1024,14 @@ let NOTES = {
  },
  "en": {
   "weekly": {
-   "title": "More sellers are pulling listings for the holidays, but contracts continue",
+   "title": "Thanksgiving week: new listings fell by half, but pending sales were more than double new listings",
    "paragraphs": [
-    "Closed sales rose more than 30% week over week in all three counties: 32.1% in King, 30.6% in Snohomish and 33.1% in Pierce. Price reductions also fell everywhere, led by Snohomish at 30.8%, with King down 12.5% and Pierce down 13.0%.",
-    "This week's company briefing described two things happening at once. Withdrawals are rising quickly as the year ends and price reductions continue, but the briefing read many withdrawals as temporary, with sellers planning to relist in January, rather than as a sign of a market collapse. King County's canceled and expired listings rose 7.2% this week.",
-    "This year also looks different from last. According to the company's data, new listings dropped sharply just before Thanksgiving last year, while this year's decline has been milder at about 5.7%. This week, new listings fell 10.8% in King and rose 9.8% in Snohomish and 25.5% in Pierce. Pending sales exceeded new listings in all three counties.",
-    "Conditions differ by area. The Eastside is seeing fewer listings and well-supported prices, and the company's data shows Pierce prices and sales above last year. Snohomish homes are taking longer to sell, but the county stands out as relatively more affordable. Buyers may find homes that have already been repriced, and sellers can decide whether to continue now or relist in January based on local trends."
+    "All five measures fell week over week in all three counties during Thanksgiving week (Nov 26). New listings dropped the most: down 54.4% in King, 53.4% in Snohomish and 51.4% in Pierce, leaving each county below half of last week's level.",
+    "Pending sales varied more by county. Snohomish (down 8.9%) and Pierce (down 8.7%) saw only single-digit declines, while King fell 27.9%. Pending sales were still more than double new listings everywhere: 2.3x in King, 2.5x in Snohomish and 2.7x in Pierce.",
+    "Closed sales fell 33.4% in King, 22.8% in Snohomish and 18.8% in Pierce. Price reductions fell 47.0% in King, 38.6% in Pierce and 32.8% in Snohomish, and canceled and expired listings fell 30.6% in King, 20.9% in Snohomish and 12.2% in Pierce.",
+    "One holiday week is too short to call a trend, so it's best read alongside next week's numbers."
    ],
-   "source": "Based on Nov 16–23 NWMLS county activity (new listings = Active; canceled/expired = Canceled + Expired) and the company briefing shared with Jun. Briefing figures may cover different periods or groups of properties from the weekly table."
+   "source": "Based on Nov 23–30 NWMLS county activity (new listings = Active; canceled/expired = Canceled + Expired)."
   },
   "areas": {
    "King": {
