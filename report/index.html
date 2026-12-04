@@ -38,5 +38,5 @@ fetch('reports.json',{cache:'no-store'}).then(r=>r.json()).then(R=>{
   const [l,...rest]=R; const a=document.getElementById('latest');
   a.href=l.file; document.getElementById('l-title').textContent=name(l.ym);
   if(rest.length) document.getElementById('list').innerHTML=rest.map(x=>`<li><a href="${x.file}">${name(x.ym)}<span>PDF 열기</span></a></li>`).join('');
-}).catch(()=>{document.getElementById('l-title').textContent='2026년 10월호';document.getElementById('latest').href='2026-10.pdf'});
+}).catch(()=>{document.getElementById('l-title').textContent='2026년 11월호';document.getElementById('latest').href='2026-11.pdf'});
 </script></body></html>

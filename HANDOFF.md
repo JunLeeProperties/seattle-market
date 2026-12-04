@@ -11,7 +11,7 @@
 |---|---|
 | 라이브 웹페이지 | https://junleeproperties.github.io/seattle-market/ (영어: `?lang=en`) |
 | 저장소 | github.com/JunLeeProperties/seattle-market (GitHub Pages, main 브랜치 루트) |
-| 월간 PDF 리포트 (2026년 10월, 21쪽) | Jun이 갖고 있음: JunLee_Market_Report_2026-10_v2.pdf (Claude Design 캔버스에서 편집함) |
+| 월간 PDF 리포트 (21쪽) | `report/YYYY-MM.pdf`. 10월호는 Claude Design 캔버스에서 편집(JunLee_Market_Report_2026-10_v2.pdf), 11월호부터는 저장소 밖 `compass/market-pulse-monthly/report-design/` 스크립트로 만듦 |
 
 ## 파일 구조
 - `index.html` — 빌드 결과(직접 고치지 말 것). `src/build.py` 실행으로 생성
@@ -35,6 +35,7 @@
 ## 마켓 리포트 PDF + QR
 - QR → https://junleeproperties.github.io/seattle-market/report/ (고정 주소, QR 재인쇄 불필요)
 - 매달: `report/YYYY-MM.pdf` 추가 → `report/reports.json`에 `{"file":"YYYY-MM.pdf","ym":"YYYY-MM","pages":N}` 한 줄 추가 → 푸시. 최신 달이 자동으로 맨 위, 나머지는 '지난 리포트'로 쌓임
+- PDF 만들기(11월호부터): `make_report.py`가 지난달 디자인 파일을 틀로 숫자·표·그래프만 새 달 NWMLS 원자료로 다시 채움 → `dc2print.py` + Chrome 인쇄 → `check_report.py`가 PDF 글자와 그래프 좌표를 원자료와 따로 계산해 대조. 문구·디자인은 그대로.
 
 ## 판정 방식
 재고 소진 기간·판매 소요일·최초 리스팅가 대비를 그 지역 예년(2024·2025년 9~11월 평균, 인덱스 8,9,10,20,21,22)과 비교. msi/dom ±15%, po ±0.8%p → 신호 점수. 거기에 거래 건수·새 매물·가격 흐름을 사람이 보고 최종 판정(뚜렷/기우는 중/신호 엇갈림)을 `notes.json`에 적음.
@@ -81,4 +82,4 @@
 - 10월 값은 NWMLS가 늦게 들어온 거래를 반영해 조금 바뀌었지만(예: 킹 거래 1,772 → 1,796), 사이트의 10월 값은 게시한 그대로 두고 11월만 추가함.
 - 11월 판정: 16개 지역이 신호 3개 모두 바이어 쪽, 에버렛만 1개(신호 엇갈림). 지역 문장(read·sub·watch)은 숫자로 다시 씀. 주간 글은 그대로 둠.
 - Jun의 의견(이미 있던 11개 지역 jun_memo + 전체 의견, 한·영): Jun 요청(12/4)으로 11월 회사 브리핑 내용과 11월 NWMLS 분석을 합쳐 Jun 말투로 새로 씀. 브리핑 숫자 중 11월 NWMLS와 방향이 다른 것(이스트사이드 매물·신규 매물 감소율 등)은 넣지 않음. 데이터로 본 시장(read·watch)은 Claude 분석만 두고 브리핑 내용은 넣지 않음. 빈 jun_memo 6곳은 그대로 빈칸.
-- 맨 위 리포트 버튼은 11월 PDF를 올릴 때까지 "10월 마켓 리포트 PDF"로 둠.
+- 맨 위 리포트 버튼은 최신 PDF 달로 맞춤(지금 "11월 마켓 리포트 PDF"). `report/index.html`의 불러오기 실패 대비 링크도 최신 달로 바꿈.
