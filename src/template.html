@@ -198,6 +198,8 @@ footer b{color:var(--ink)}
 .op-body{padding:0 20px 22px;font-size:15px;line-height:1.9;white-space:pre-line;word-break:keep-all;max-width:880px}
 .jask{display:block;margin-top:16px;font-size:13.5px;font-weight:700;color:var(--g);text-decoration:none}
 @media(max-width:860px){.two{grid-template-columns:1fr}}
+/* Jun의 의견이 먼저. 의견이 아직 없는 지역은 데이터가 먼저 */
+.two.nomemo .col.data{order:-1}
 #jun{margin-bottom:30px}
 .lang{display:flex;border:1px solid var(--ink);margin-right:12px;flex-shrink:0}
 @media(max-width:860px){.lang{margin-left:auto}}
@@ -420,17 +422,17 @@ html.rvon .rv.in{opacity:1;transform:none;transition:opacity .6s var(--ease),tra
   <section id="jun">
     <h2 id="j-title">시장 분석과 현장에서 보는 Jun의 의견</h2>
     <p class="jlead" data-en="Explore the NWMLS data alongside Jun&#39;s perspective, informed by client work and discussions with colleagues.">NWMLS 데이터 분석과 함께, 현장 경험과 동료들과 나눈 이야기를 바탕으로 정리한 Jun의 의견을 담았습니다.</p>
-    <div class="two">
+    <div class="two" id="j-two">
+      <div class="col jv">
+        <div class="colh"><img src="data:image/jpeg;base64,__FACE__" alt="Jun Lee"><div><b data-en="Jun&#39;s View">현장에서 보는 Jun의 의견</b><small>Jun Lee · Compass</small></div></div>
+        <p class="memo" id="j-memo"></p>
+        <a class="jask" href="#contact" data-en="Curious about your home or neighborhood? Feel free to reach out →">우리 집, 우리 동네 이야기가 궁금하시면 편하게 연락 주세요 →</a>
+      </div>
       <div class="col data">
         <div class="colh"><span class="badge">DATA</span><b data-en="What the Data Says">데이터로 본 시장</b><small data-en="Based on NWMLS">NWMLS 기준</small></div>
         <p class="data-period" data-en="November 2026 · City price measures: Sep–Nov, compared with the same period last year · Seasonal baseline: Sep–Nov 2024 and 2025">2026년 11월 · 도시 가격 지표는 9~11월 기준, 작년 같은 기간과 비교 · 예년은 2024·2025년 9~11월 평균</p>
         <ol id="d-read"></ol>
         <p class="dwatch"><b data-en="Watch next month">다음 달에 지켜볼 것</b><span id="d-watch"></span></p>
-      </div>
-      <div class="col jv">
-        <div class="colh"><img src="data:image/jpeg;base64,__FACE__" alt="Jun Lee"><div><b data-en="Jun&#39;s View">현장에서 보는 Jun의 의견</b><small>Jun Lee · Compass</small></div></div>
-        <p class="memo" id="j-memo"></p>
-        <a class="jask" href="#contact" data-en="Curious about your home or neighborhood? Feel free to reach out →">우리 집, 우리 동네 이야기가 궁금하시면 편하게 연락 주세요 →</a>
       </div>
     </div>
   </section>
@@ -614,6 +616,7 @@ function renderJun(){
   $('d-read').innerHTML=(N.read||[]).map(t=>`<li>${t}</li>`).join('');
   $('d-watch').textContent=N.watch||'';
   $('j-memo').textContent=N.jun_memo||'';
+  $('j-two').classList.toggle('nomemo',!N.jun_memo);
   const overview=LANG==='en'?(NOTES.en&&NOTES.en.overview)||'':NOTES.overview||'';
   $('j-overview').hidden=!overview;
   $('j-overview-body').textContent=overview;
