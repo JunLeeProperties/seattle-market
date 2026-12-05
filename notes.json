@@ -7,10 +7,10 @@
    "예년에는 땡스기빙 주간에 펜딩이 60% 넘게 빠져서 별 의미 없는 숫자라고 생각했습니다. 그런데 올해는 시애틀 쪽이 펜딩이 30% 정도만 줄었습니다. 펜딩이 신규 리스팅보다 3배 가까이 많고, 피어스는 4배 정도 됩니다.",
    "셀러분들은 매물을 거의 안 내놓고 계세요. 특히 Eastside는 신규 리스팅이 70% 넘게 줄었네요.",
    "집이 마켓에 머무는 기간도 한동안 길어지다가 다시 짧아졌습니다. 시애틀 37일, Eastside 30일 정도로 9월 초 이후 가장 짧습니다.",
-   "바이어 시장이 심화 되었던 지역에는 좋은 소식이 많이 들려오네요.",
+   "바이어 시장이 심화되었던 지역에는 좋은 소식이 많이 들려오네요.",
    "좋은 하루 되세요."
   ],
-  "source": "11월 23~30일 NWMLS 카운티별 주간 수치입니다. 신규 매물은 Active, 취소·만료는 Canceled+Expired로 집계했습니다."
+  "source": "11월 23~30일 NWMLS 카운티별 주간 수치입니다. 신규 매물은 Active만 셌고, 취소와 만료는 Canceled와 Expired를 합친 숫자입니다."
  },
  "areas": {
   "King": {
@@ -20,13 +20,13 @@
    "cls": "by",
    "sub": "판매 소요일이 26일로 늘면서 세 신호 모두 바이어 쪽이 됐습니다",
    "read": [
-    "재고 소진 기간은 4.2개월로 예년 이맘때(3.1개월)보다 37% 깁니다. 10월(4.9개월)보다는 짧아졌습니다.",
-    "판매 소요일 중간값은 26일로 예년(17일)보다 길었고, 최초 리스팅가 대비 거래가 비율은 95.9%로 예년(98.4%)보다 낮습니다.",
-    "11월 중간 거래가는 약 78.5만 달러로 작년 같은 기간보다 4.3% 내렸고, sqft당 가격은 6.8% 내렸습니다.",
+    "재고 소진 기간은 약 4개월입니다. 예년 이맘때(약 3개월)보다 37% 길지만, 10월(약 5개월)보다는 짧아졌습니다.",
+    "팔리기까지 걸린 기간(중간값)은 26일로 예년(17일)보다 길었습니다. 집은 처음 리스팅 가격의 약 96%에 팔렸는데, 예년에는 98% 정도였습니다.",
+    "11월 중간 거래가는 약 79만 달러로, 작년 같은 기간보다 4% 조금 넘게 내렸습니다. sqft당 가격은 7% 가까이 내렸습니다.",
     "11월 거래 완료는 1,316건으로 작년 11월보다 23% 줄었고, 펜딩은 1,392건으로 14% 줄었습니다. 현재 매물은 7,975채로 10월(9,509채)보다 줄었지만 작년보다 26% 많습니다."
    ],
    "watch": "1월에 새 매물이 다시 나올 때 최초 리스팅가 대비가 97% 위로 돌아오는지, 판매 소요일이 줄어드는지",
-   "jun_memo": "킹카운티는 아직 바이어가 비교하고 가격을 이야기해 볼 여지가 있는 시장이라고 봅니다. 11월 매물은 7,975채로 10월보다 16% 줄었지만 작년 11월보다는 26% 많고, 처음 내놓은 가격 대비 95.9%에 거래됐어요. 펜딩은 작년보다 14.5%, 거래 완료는 23.1% 줄었습니다.\n\n회사 브리핑에서는 계절적으로 둔화되는 가운데서도 신규 매물 감소 폭이 2022년 이후 평균보다 덜하고, 바이어들의 움직임은 여전히 살아 있다고 봤어요. 실제로 11월 신규 매물은 작년 11월과 거의 같았고(1.6% 증가), 땡스기빙 주간에도 펜딩이 예년보다 덜 줄었습니다.\n\n연말을 맞아 매물을 거두는 셀러도 많았습니다. 주간 집계로 보면 11월 4주 동안 취소·만료가 1,378건으로, 새로 나온 매물 1,202건보다 많았어요. 회사에서는 1월에 다시 내놓으려는 일시적인 철회가 많다고 봤습니다. 1월에 같은 집이 다시 나온다면 이전 가격과 전체 판매 기간을 함께 보시는 게 좋겠습니다.\n\n사우스 킹카운티는 11월에 팔리는 속도가 느려졌어요. 판매 소요일이 켄트는 42일, 페더럴웨이는 48일입니다. 그래도 페더럴웨이는 거래 건수와 펜딩이 작년과 비슷했고, 메이플밸리의 9~11월 중간 거래가는 작년보다 5.5% 높았습니다. 카운티 전체 분위기보다는 동네와 가격대별로 계약이 얼마나 유지되는지 계속 살펴보려고 합니다."
+   "jun_memo": "킹카운티에서 11월에 제일 눈에 띈 건 거둬들인 매물입니다. 주간 숫자로 11월 4주 동안 취소되거나 익스파이어된 리스팅이 1,378건인데, 새로 나온 리스팅은 1,202건이었습니다. 회사 브리핑에서는 이걸 1월에 다시 내놓으려는 일시적인 철회로 봤고, 저도 그렇게 봅니다.\n\n브리핑에서는 킹카운티가 계절적으로 느려지고 있어도 바이어 움직임은 살아 있다고 했습니다. 땡스기빙 주간 글에 썼듯이 연휴에도 바이어들이 꽤 활발했던 걸 보면 맞는 얘기입니다. 다만 11월 한 달 펜딩은 작년보다 14% 적어서, 작년만큼 활발하다는 뜻은 아닙니다.\n\n매물은 10월보다 16% 줄었지만 작년 11월보다는 아직 26% 많습니다. 바이어분들은 비교하고 가격을 얘기해 볼 여유가 있습니다. 1월에 같은 집이 새 리스팅처럼 다시 나오면 이전 가격과 마켓에 있었던 기간을 꼭 같이 보세요.\n\n사우스 킹카운티는 계속 보고 있습니다. 11월에는 렌튼과 페더럴웨이 펜딩이 작년보다 조금 늘었고 켄트는 많이 줄어서, 같은 사우스 킹이라도 동네마다 달랐습니다."
   },
   "Snohomish": {
    "name": "스노호미시카운티",
@@ -35,13 +35,13 @@
    "cls": "by",
    "sub": "거래는 작년보다 29% 줄었고 매물은 42% 많습니다",
    "read": [
-    "재고 소진 기간은 3.8개월로 예년 이맘때(2.4개월)보다 58% 깁니다. 10월(4.3개월)보다는 짧아졌습니다.",
-    "판매 소요일 중간값은 26일로 예년(18일)보다 길었고, 최초 리스팅가 대비 거래가 비율은 96.2%로 예년(98.5%)보다 낮습니다.",
-    "11월 중간 거래가는 약 67.2만 달러로 작년 같은 기간보다 3.7% 내렸고, sqft당 가격은 5.6% 내렸습니다.",
+    "재고 소진 기간은 약 4개월입니다. 예년 이맘때(2개월 반 정도)보다 58% 길지만, 10월(4개월 반 정도)보다는 짧아졌습니다.",
+    "팔리기까지 걸린 기간(중간값)은 26일로 예년(18일)보다 길었습니다. 집은 처음 리스팅 가격의 약 96%에 팔렸는데, 예년에는 99% 정도였습니다.",
+    "11월 중간 거래가는 약 67만 달러로, 작년 같은 기간보다 4% 가까이 내렸습니다. sqft당 가격은 6% 가까이 내렸습니다.",
     "11월 거래 완료는 513건으로 작년 11월보다 29% 줄었고, 펜딩은 603건으로 15% 줄었습니다. 현재 매물은 2,992채로 10월(3,455채)보다 줄었지만 작년보다 42% 많습니다."
    ],
    "watch": "1월에 새 매물이 다시 나올 때 최초 리스팅가 대비가 97% 위로 돌아오는지, 판매 소요일이 줄어드는지",
-   "jun_memo": "스노호미시카운티는 11월 월간 숫자로 보면 아직 조정이 이어지고 있습니다. 매물은 작년 11월보다 42% 많고, 거래 완료는 29% 줄었어요. 판매 소요일 중간값도 26일로 작년(24일)보다 조금 길어졌습니다.\n\n그래도 가격은 생각보다 잘 버티고 있어요. 회사 브리핑에서는 2019년 수준까지 내려갈 거라는 걱정과 달리 2023년 수준을 지키고 있다고 봤는데, NWMLS 숫자로도 11월 중간 거래가가 약 67만 2천 달러로 2023년 11월(약 67만 9천 달러)과 비슷합니다. 작년 11월보다는 3.7% 낮아요.\n\n그래서 저는 스노호미시를 여전히 구매 부담이 상대적으로 덜한 대안으로 보고 있습니다. 린우드처럼 펜딩이 작년보다 늘어난 곳도 있어서 카운티 전체를 똑같이 보기는 어렵습니다. 회복을 이야기하기는 이르지만, 그동안 가격 때문에 망설이셨던 분들께는 여유 있게 비교해 볼 수 있는 시기라고 생각합니다."
+   "jun_memo": "스노호미시는 가격이 2023년 수준에서 버티고 있습니다. 회사 브리핑에서 2019년 수준까지 떨어지지는 않고 2023년 수준을 지킨다고 했는데, 11월 중간 거래가가 약 67만 2천 달러로 2023년 11월(약 67만 9천 달러)과 비슷합니다. 작년 11월보다는 4% 가까이 낮습니다.\n\n대신 거래는 느립니다. 거래 완료가 작년 11월보다 29% 적었고, 브리핑에서 말한 대로 팔리는 데 걸리는 기간도 조금 길어졌습니다. 매물은 작년보다 42% 많습니다.\n\n그래서 가격 때문에 망설이셨던 분들께는 여유 있게 비교해 볼 수 있는 때입니다. 브리핑에서도 스노호미시를 구매 여력이 좋은 시장으로 꼽았습니다. 다만 동네마다 다릅니다. 린우드는 펜딩이 작년보다 늘었고, 에버렛은 9~11월 중간 거래가가 작년보다 11% 낮았습니다."
   },
   "Pierce": {
    "name": "피어스카운티",
@@ -50,13 +50,13 @@
    "cls": "by",
    "sub": "가격은 작년 수준이지만 팔리기까지 39일이 걸립니다",
    "read": [
-    "재고 소진 기간은 3.9개월로 예년 이맘때(3.3개월)보다 18% 깁니다. 10월(4.3개월)보다는 짧아졌습니다.",
-    "판매 소요일 중간값은 39일로 예년(25일)보다 길었고, 최초 리스팅가 대비 거래가 비율은 96.3%로 예년(98.2%)보다 낮습니다.",
-    "11월 중간 거래가는 약 55.3만 달러로 작년 같은 기간과 거의 같았고, sqft당 가격은 2.6% 내렸습니다.",
+    "재고 소진 기간은 약 4개월입니다. 예년 이맘때(3개월 반 정도)보다 18% 길지만, 10월(4개월 반 정도)보다는 짧아졌습니다.",
+    "팔리기까지 걸린 기간(중간값)은 39일로 예년(25일)보다 길었습니다. 집은 처음 리스팅 가격의 약 96%에 팔렸는데, 예년에는 98% 정도였습니다.",
+    "11월 중간 거래가는 약 55만 달러로, 작년 같은 기간과 거의 같았습니다. sqft당 가격은 3% 가까이 내렸습니다.",
     "11월 거래 완료는 704건으로 작년 11월보다 15% 줄었고, 펜딩은 733건으로 13% 줄었습니다. 현재 매물은 3,654채로 10월(4,102채)보다 줄었지만 작년보다 16% 많습니다."
    ],
    "watch": "1월에 새 매물이 다시 나올 때 최초 리스팅가 대비가 97% 위로 돌아오는지, 판매 소요일이 줄어드는지",
-   "jun_memo": "피어스카운티는 계속 주목하고 있는 곳입니다. 회사 브리핑에서는 스노호미시와 반대로 피어스의 거래가와 거래량이 작년보다 오르는 흐름이라고 봤어요. 11월 NWMLS 숫자로 보면 가격은 그 말대로 버티고 있습니다. 중간 거래가는 약 55만 3천 달러로 작년 11월보다 0.5% 높았어요.\n\n다만 거래는 아직 따라오지 못하고 있습니다. 거래 완료는 작년보다 15%, 펜딩은 13% 줄었고, 판매 소요일도 39일로 작년(32일)보다 길어졌어요. 신규 매물은 작년보다 5% 적게 나왔지만, 매물은 아직 작년보다 16% 많습니다.\n\n가격이 버티는 건 좋게 보고 있지만, 1월에 매물이 다시 나올 때 계약이 그 속도를 따라가는지 함께 보려고 합니다. 땡스기빙 주간에 피어스 펜딩이 신규 매물보다 훨씬 많았던 건 반가운 신호였어요."
+   "jun_memo": "피어스는 회사 브리핑과 NWMLS 11월 숫자가 꽤 달랐습니다. 브리핑에서는 스노호미시와 반대로 가격과 거래량이 작년보다 오르고, 팔리는 기간도 크게 짧아졌다고 봤습니다. 작년이 부진했던 영향도 있다고 했습니다.\n\nNWMLS 11월 숫자로는 가격만 그랬습니다. 중간 거래가는 작년 11월보다 조금 높았는데, 거래 완료는 15% 줄었고 팔리기까지 걸린 기간도 39일로 작년보다 길어졌습니다. 보는 기간이나 기준이 달라서일 수도 있습니다.\n\n그래도 세 카운티 중에 작년 가격을 지킨 곳은 피어스뿐이라 계속 보고 있습니다. 가격이 버티는 동안 거래가 따라붙는지가 관건입니다."
   },
   "Seattle": {
    "name": "시애틀",
@@ -65,73 +65,73 @@
    "cls": "by",
    "sub": "10월보다 천천히 팔리고, 처음 가격보다 더 낮게 거래됐습니다",
    "read": [
-    "재고 소진 기간은 4.2개월로 예년 이맘때(3.5개월)보다 21% 깁니다. 10월(4.9개월)보다는 짧아졌습니다.",
-    "판매 소요일 중간값은 20일로 예년(16일)보다 길었고, 최초 리스팅가 대비 거래가 비율은 97.6%로 예년(98.8%)보다 낮습니다.",
-    "9~11월 중간 거래가는 약 83.8만 달러로 작년 같은 기간보다 3.2% 내렸고, sqft당 가격은 5.4% 내렸습니다.",
+    "재고 소진 기간은 약 4개월입니다. 예년 이맘때(3개월 반 정도)보다 21% 길지만, 10월(약 5개월)보다는 짧아졌습니다.",
+    "팔리기까지 걸린 기간(중간값)은 20일로 예년(16일)보다 길었습니다. 집은 처음 리스팅 가격의 약 98%에 팔렸는데, 예년에는 99% 정도였습니다.",
+    "9~11월 중간 거래가는 약 84만 달러로, 작년 같은 기간보다 3% 조금 넘게 내렸습니다. sqft당 가격은 5% 조금 넘게 내렸습니다.",
     "11월 거래 완료는 461건으로 작년 11월보다 25% 줄었고, 펜딩은 485건으로 17% 줄었습니다. 현재 매물은 2,966채로 10월(3,541채)보다 줄었지만 작년보다 12% 많습니다."
    ],
    "watch": "판매 소요일이 10월처럼 2주 안팎으로 돌아오는지, 거래가 비율이 98% 선을 회복하는지",
-   "jun_memo": "시애틀은 매물이 많아졌어도 가격과 상태가 맞는 집에는 바이어가 움직이는 시장이라고 봅니다. 11월에는 10월보다 조금 천천히 팔렸어요. 판매 소요일 중간값이 12일에서 20일로 늘었고, 처음 내놓은 가격 대비 거래가도 98.4%에서 97.6%로 내려왔습니다. 그래도 이번 달 도시들 가운데 에버렛 다음으로 처음 가격에 가깝게 거래된 곳이에요.\n\n회사 브리핑에서도 킹카운티 바이어들의 움직임은 여전히 살아 있다고 봤고, 땡스기빙 주간에도 시애틀 쪽 펜딩은 예년보다 덜 줄었습니다. 다만 11월 펜딩은 작년보다 17% 적어서, 연말 숫자만으로 분위기가 바뀌었다고 보기는 이릅니다.\n\n바이어분들은 오래 남아 있거나 재등록된 집의 가격 이력을 살펴보시면 좋겠고, 셀러분들은 비슷한 집의 최근 거래가와 현재 경쟁 매물에 맞춰 준비하셨으면 합니다."
+   "jun_memo": "시애틀은 10월보다 천천히 팔렸습니다. 팔리기까지 걸린 기간이 12일에서 20일로 늘었습니다. 작년 11월과 같은 수준이라 계절 영향이 커 보입니다. 처음 내놓은 가격의 약 98%에 팔려서, 14개 도시 중에는 에버렛 다음으로 높았습니다.\n\n이번 회사 브리핑에 시애틀만 따로 다룬 내용은 없었습니다. 땡스기빙 주간에는 킹카운티 바이어들이 생각보다 활발했는데, 시애틀은 11월 한 달로 보면 펜딩이 작년보다 17% 적습니다. 분위기가 바뀌었다고 하기는 아직 이릅니다.\n\n저는 시애틀을 가격과 상태가 맞는 집에는 바이어가 움직이는 시장으로 봅니다. 셀러분들은 비슷한 집이 최근 얼마에 팔렸는지 보고 처음 가격을 잡으시고, 바이어분들은 오래 나와 있던 집의 가격 변동 이력을 확인해 보세요."
   },
   "Bellevue": {
    "name": "벨뷰",
    "label": "바이어 쪽으로 뚜렷하게 기움",
    "tag": "바이어 쪽 (뚜렷)",
    "cls": "by",
-   "sub": "재고 소진 기간이 14개 도시 중 가장 길고, 거래가 비율은 93.4%입니다",
+   "sub": "재고 소진 기간이 14개 도시 중 가장 길고, 거래가 비율은 93% 정도입니다",
    "read": [
-    "재고 소진 기간은 5.1개월로 예년 이맘때(2.9개월)보다 78% 깁니다. 10월(5.8개월)보다는 짧아졌습니다.",
-    "판매 소요일 중간값은 23일로 예년(14일)보다 길었고, 최초 리스팅가 대비 거래가 비율은 93.4%로 예년(98.0%)보다 낮습니다.",
-    "9~11월 중간 거래가는 약 136만 달러로 작년 같은 기간보다 6.9% 내렸고, sqft당 가격은 8.4% 내렸습니다.",
+    "재고 소진 기간은 약 5개월입니다. 예년 이맘때(약 3개월)보다 78% 길지만, 10월(약 6개월)보다는 짧아졌습니다.",
+    "팔리기까지 걸린 기간(중간값)은 23일로 예년(14일)보다 길었습니다. 집은 처음 리스팅 가격의 약 93%에 팔렸는데, 예년에는 98% 정도였습니다.",
+    "9~11월 중간 거래가는 약 136만 달러로, 작년 같은 기간보다 7% 내렸습니다. sqft당 가격은 8% 조금 넘게 내렸습니다.",
     "11월 거래 완료는 60건으로 작년 11월보다 31% 줄었고, 펜딩은 78건으로 5% 줄었습니다. 현재 매물은 552채로 10월(642채)보다 줄었지만 작년보다 55% 많습니다."
    ],
    "watch": "1월에 매물이 다시 늘 때 거래가 비율이 95% 위로 돌아오는지, 거래 건수가 작년 수준을 회복하는지",
-   "jun_memo": "벨뷰는 아직 바이어들이 지켜보는 분위기가 남아 있지만, 매물이 줄어드는 흐름은 이어지고 있습니다. 11월 매물은 552채로 7월(727채) 이후 계속 줄었고, 10월보다도 14% 적어요.\n\n회사 브리핑에서도 이스트사이드는 매물이 줄고, 펜딩이 크게 꺾이지 않으며, 중간 거래가도 버티고 있다고 봤어요. 다만 이 페이지의 11월 월간 숫자로 보면 아직 조심스럽습니다. 매물은 작년 11월보다 55% 많고, 처음 내놓은 가격 대비 거래가는 93.4%로 14개 도시 중 낮은 편이에요. 9~11월 중간 거래가도 약 136만 달러로 작년보다 6.9% 낮았습니다. 회사 자료와 이 페이지의 수치는 기준이 달라서, 숫자 하나하나보다는 방향을 함께 보시면 좋겠습니다.\n\n그래서 지금은 셀러가 가격을 고집하기 어렵고, 바이어는 협상할 여지가 있는 시장으로 봅니다. 그래도 펜딩은 작년 11월과 큰 차이가 없어서(4.9% 감소), 가격이 맞는 집에는 바이어들이 움직이고 있다고 생각해요. 매물이 줄어드는 흐름이 1월까지 이어지면서 거래가 비율이 다시 올라오는지 보고 싶습니다."
+   "jun_memo": "벨뷰는 매물이 7월 이후 넉 달 연속 줄어서 11월에는 552채가 됐습니다. 지난달에는 매물이 줄었다는 것만으로 수요가 살아났다고 보기는 어렵다고 말씀드렸습니다. 11월에는 새로 나온 리스팅(112건)이 펜딩(78건)보다 많았는데도 매물이 줄었습니다. 회사 브리핑에서 말한 것처럼 연말에 거둔 집이 많았던 것 같습니다.\n\n브리핑에서는 벨뷰, 커클랜드 같은 Eastside를 매물이 작년보다 줄고 가격도 버티는 곳으로 봤는데, 이 페이지의 NWMLS 숫자는 다릅니다. 벨뷰 매물은 작년 11월보다 55% 많고, 팔린 집들은 처음 내놓은 가격의 93% 정도에 거래됐습니다. 브리핑이 보는 범위나 기준이 달라서 그런 것 같습니다.\n\n그래서 벨뷰는 아직 셀러가 가격을 고집하기 어려운 시장입니다. 그래도 펜딩은 작년 11월과 큰 차이가 없었습니다. 거둔 집들이 1월에 다시 나오면 매물이 얼마나 늘지 궁금합니다."
   },
   "Kirkland": {
    "name": "커클랜드",
    "label": "바이어 쪽으로 뚜렷하게 기움",
    "tag": "바이어 쪽 (뚜렷)",
    "cls": "by",
-   "sub": "9~11월 중간 거래가가 작년보다 9.8% 낮습니다",
+   "sub": "9~11월 중간 거래가가 작년보다 10% 가까이 낮습니다",
    "read": [
-    "재고 소진 기간은 4.5개월로 예년 이맘때(2.8개월)보다 59% 깁니다. 10월(5.0개월)보다는 짧아졌습니다.",
-    "판매 소요일 중간값은 20일로 예년(17일)보다 길었고, 최초 리스팅가 대비 거래가 비율은 95.6%로 예년(98.0%)보다 낮습니다.",
-    "9~11월 중간 거래가는 약 120만 달러로 작년 같은 기간보다 9.8% 내렸고, sqft당 가격은 9.0% 내렸습니다.",
+    "재고 소진 기간은 4개월 반 정도입니다. 예년 이맘때(약 3개월)보다 59% 길지만, 10월(약 5개월)보다는 짧아졌습니다.",
+    "팔리기까지 걸린 기간(중간값)은 20일로 예년(17일)보다 길었습니다. 집은 처음 리스팅 가격의 약 96%에 팔렸는데, 예년에는 98% 정도였습니다.",
+    "9~11월 중간 거래가는 약 120만 달러로, 작년 같은 기간보다 10% 가까이 내렸습니다. sqft당 가격은 9% 내렸습니다.",
     "11월 거래 완료는 76건으로 작년 11월보다 29% 줄었고, 펜딩은 72건으로 19% 줄었습니다. 현재 매물은 503채로 10월(562채)보다 줄었지만 작년보다 45% 많습니다."
    ],
    "watch": "1월에 새 매물이 다시 나올 때 최초 리스팅가 대비가 97% 위로 돌아오는지, 판매 소요일이 줄어드는지",
-   "jun_memo": "요즘 커클랜드에서는 98034 지역을 계속 눈여겨보고 있어요. 100만 달러 이하의 집들이 많이 나오면서, 이 가격대에서 집을 찾는 분들의 선택지가 넓어졌습니다. 9~11월 중간 거래가가 120만 달러로 작년보다 9.8% 낮아진 데에도 이런 가격대 매물이 늘어난 영향이 있지 않을까 생각해요.\n\n11월 숫자는 조금 무거웠습니다. 펜딩은 72건으로 작년보다 19% 줄었고, 매물은 작년 11월보다 45% 많아요. 그래도 판매 소요일 중간값은 20일로 작년(27일)보다 짧았고, 처음 내놓은 가격 대비 95.6%에 거래돼 이스트사이드 도시 중에서는 가장 높았습니다. 회사 브리핑에서 이스트사이드 매물이 빠르게 소진된다고 본 것과 같은 방향이에요.\n\n커클랜드라고 해서 모든 집이 같은 상황은 아닙니다. 지금은 동네와 가격대를 나눠서 보시는 게 좋겠어요."
+   "jun_memo": "커클랜드는 요즘도 98034 지역을 눈여겨보고 있습니다. 100만 달러 이하 집들이 많이 나오면서, 이 가격대를 찾는 분들의 선택지가 넓어졌습니다.\n\n회사 브리핑에서는 커클랜드를 벨뷰와 함께 매물이 작년보다 줄고 가격이 버티는 Eastside로 묶었는데, 커클랜드의 NWMLS 숫자는 좀 다릅니다. 매물은 작년 11월보다 45% 많고, 9~11월 중간 거래가는 10% 가까이 낮습니다. 그래도 팔리는 속도는 빨라졌습니다. 팔리기까지 걸린 기간이 20일로, 작년 11월보다 일주일 짧아졌습니다.\n\n커클랜드라고 다 같은 상황은 아닙니다. 동네와 가격대를 나눠서 보시는 게 좋겠습니다."
   },
   "Redmond": {
    "name": "레드몬드",
    "label": "바이어 쪽으로 뚜렷하게 기움",
    "tag": "바이어 쪽 (뚜렷)",
    "cls": "by",
-   "sub": "최초 리스팅가 대비 거래가 비율이 93.8%로 10월보다 더 낮아졌습니다",
+   "sub": "최초 리스팅가 대비 거래가 비율이 94% 정도로 10월보다 더 낮아졌습니다",
    "read": [
-    "재고 소진 기간은 4.0개월로 예년 이맘때(2.0개월)보다 97% 깁니다. 10월(5.0개월)보다는 짧아졌습니다.",
-    "판매 소요일 중간값은 22일로 예년(14일)보다 길었고, 최초 리스팅가 대비 거래가 비율은 93.8%로 예년(98.7%)보다 낮습니다.",
-    "9~11월 중간 거래가는 약 123만 달러로 작년 같은 기간보다 9.3% 내렸고, sqft당 가격은 5.1% 내렸습니다.",
+    "재고 소진 기간은 약 4개월입니다. 예년 이맘때(약 2개월)보다 97% 길지만, 10월(약 5개월)보다는 짧아졌습니다.",
+    "팔리기까지 걸린 기간(중간값)은 22일로 예년(14일)보다 길었습니다. 집은 처음 리스팅 가격의 약 94%에 팔렸는데, 예년에는 99% 정도였습니다.",
+    "9~11월 중간 거래가는 약 123만 달러로, 작년 같은 기간보다 9% 조금 넘게 내렸습니다. sqft당 가격은 5% 내렸습니다.",
     "11월 거래 완료는 41건으로 작년 11월보다 31% 줄었고, 펜딩은 46건으로 21% 줄었습니다. 현재 매물은 261채로 10월(338채)보다 줄었지만 작년보다 52% 많습니다. 거래 건수가 적어 한 달 숫자는 크게 흔들릴 수 있습니다."
    ],
-   "watch": "거래가 비율 93.8%가 12월에도 이어지는지, 매물 감소가 계속되는지",
-   "jun_memo": ""
+   "watch": "거래가 비율이 94% 정도로 낮은 흐름이 12월에도 이어지는지, 매물 감소가 계속되는지",
+   "jun_memo": "레드몬드는 이번 회사 브리핑에서 따로 나온 얘기가 없어서, NWMLS 숫자만 보고 적습니다.\n\n11월에 팔린 집들은 처음 내놓은 가격의 약 94%에 거래됐습니다. 작년 11월에는 97%였으니 셀러분들이 꽤 양보한 셈입니다. 9~11월 중간 거래가도 작년보다 9% 정도 낮았습니다.\n\n다만 한 달 거래가 41건뿐이라 몇 집만 달라져도 숫자가 크게 움직입니다. 매물이 10월보다 눈에 띄게 줄었으니, 12월에도 이렇게 깎여서 팔리는지 보고 판단하려고 합니다. 지금 레드몬드에서 집을 보신다면 리스팅 가격보다 최근에 팔린 가격부터 확인해 보세요."
   },
   "Sammamish": {
    "name": "사마미시",
    "label": "바이어 쪽으로 뚜렷하게 기움",
    "tag": "바이어 쪽 (뚜렷)",
    "cls": "by",
-   "sub": "판매 소요일이 45일로 늘었고, 거래가 비율은 92.2%입니다",
+   "sub": "판매 소요일이 45일로 늘었고, 거래가 비율은 92% 정도입니다",
    "read": [
-    "재고 소진 기간은 3.8개월로 예년 이맘때(1.8개월)보다 109% 깁니다. 10월(5.1개월)보다는 짧아졌습니다.",
-    "판매 소요일 중간값은 45일로 예년(14일)보다 길었고, 최초 리스팅가 대비 거래가 비율은 92.2%로 예년(98.1%)보다 낮습니다.",
-    "9~11월 중간 거래가는 약 149만 달러로 작년 같은 기간보다 6.9% 내렸고, sqft당 가격은 8.6% 내렸습니다.",
+    "재고 소진 기간은 약 4개월입니다. 예년 이맘때(약 2개월)보다 109% 길지만, 10월(약 5개월)보다는 짧아졌습니다.",
+    "팔리기까지 걸린 기간(중간값)은 45일로 예년(14일)보다 길었습니다. 집은 처음 리스팅 가격의 약 92%에 팔렸는데, 예년에는 98% 정도였습니다.",
+    "9~11월 중간 거래가는 약 149만 달러로, 작년 같은 기간보다 7% 내렸습니다. sqft당 가격은 9% 가까이 내렸습니다.",
     "11월 거래 완료는 37건으로 작년 11월보다 16% 늘었고, 펜딩은 25건으로 19% 줄었습니다. 현재 매물은 189채로 10월(254채)보다 줄었지만 작년보다 95% 많습니다. 거래 건수가 적어 한 달 숫자는 크게 흔들릴 수 있습니다."
    ],
    "watch": "판매 소요일이 1월에도 40일대에 머무는지, 거래가 비율이 95% 위로 돌아오는지",
-   "jun_memo": "사마미시의 매물은 7월 321채에서 11월 189채로 꾸준히 줄며 정점을 지나고 있어요. 11월 거래 완료도 37건으로 작년보다 16% 늘었습니다. 회사 브리핑에서 이스트사이드 매물이 줄고 있다고 본 것과 같은 흐름이에요.\n\n다만 아직 가격 협상 여지는 큽니다. 처음 내놓은 가격 대비 92.2%에 거래됐고, 판매 소요일도 45일로 10월(20일)보다 길어졌어요. 11월 펜딩은 25건으로 작년보다 19% 적었습니다. 매물이 줄어드는 흐름이 1월에도 이어지는지 함께 보려고 합니다."
+   "jun_memo": "사마미시는 매물이 정점을 지난 것 같습니다. 7월 이후 계속 줄어서 11월에는 189채입니다. 11월 거래 완료도 37건으로 작년 11월(32건)보다 많았습니다.\n\n그런데 팔린 조건은 아직 바이어 쪽입니다. 처음 내놓은 가격의 92% 정도에 거래됐고, 팔리기까지 45일이 걸렸습니다. 오래 나와 있던 집들이 가격을 내려서 팔린 것 같습니다. 펜딩도 10월과 달리 작년보다 적었습니다. 매물이 줄었다고 바로 가격을 올려 잡기는 이른 때라, 셀러분들은 최근에 실제로 팔린 가격을 기준으로 잡으시면 좋겠습니다."
   },
   "Issaquah": {
    "name": "이사콰",
@@ -140,13 +140,13 @@
    "cls": "by",
    "sub": "펜딩은 작년보다 늘었지만, 세 신호는 모두 바이어 쪽입니다",
    "read": [
-    "재고 소진 기간은 3.8개월로 예년 이맘때(2.6개월)보다 48% 깁니다. 10월(4.7개월)보다는 짧아졌습니다.",
-    "판매 소요일 중간값은 26일로 예년(19일)보다 길었고, 최초 리스팅가 대비 거래가 비율은 95.0%로 예년(97.9%)보다 낮습니다.",
-    "9~11월 중간 거래가는 약 105만 달러로 작년 같은 기간보다 1.1% 내렸고, sqft당 가격은 7.5% 내렸습니다.",
+    "재고 소진 기간은 약 4개월입니다. 예년 이맘때(2개월 반 정도)보다 48% 길지만, 10월(4개월 반 정도)보다는 짧아졌습니다.",
+    "팔리기까지 걸린 기간(중간값)은 26일로 예년(19일)보다 길었습니다. 집은 처음 리스팅 가격의 약 95%에 팔렸는데, 예년에는 98% 정도였습니다.",
+    "9~11월 중간 거래가는 약 105만 달러로, 작년 같은 기간보다 1% 내렸습니다. sqft당 가격은 8% 가까이 내렸습니다.",
     "11월 거래 완료는 39건으로 작년과 비슷했고, 펜딩은 45건으로 12% 늘었습니다. 현재 매물은 194채로 10월(244채)보다 줄었지만 작년보다 38% 많습니다. 거래 건수가 적어 한 달 숫자는 크게 흔들릴 수 있습니다."
    ],
    "watch": "펜딩 증가가 12월 거래 완료로 이어지는지",
-   "jun_memo": "이사콰는 11월에도 펜딩이 작년보다 늘었다는 점을 좋게 보고 있습니다. 11월 펜딩은 45건으로 작년 11월보다 12.5% 많았고, 10월보다도 늘었어요. 비수기로 접어드는 시기에도 계약으로 이어지는 집들이 있다는 건 반가운 부분입니다.\n\n지난달에 펜딩이 실제 거래로 이어지는지 보고 싶다고 말씀드렸는데요, 11월 거래 완료는 39건으로 작년과 거의 같았고 판매 소요일 중간값도 26일로 10월(33일)보다 짧아졌습니다. 회사 브리핑에서 이스트사이드의 매수세가 탄탄하다고 본 것과 같은 방향이에요.\n\n아직 매물은 작년보다 38% 많고 처음 내놓은 가격 대비 95.0%에 거래돼서, 바이어에게 협상 여지가 있는 시장인 건 맞습니다. 거래 건수가 많지 않은 지역이라 한 달 숫자로 판단하기는 조심스럽지만, 조금씩 분위기가 달라지고 있지 않나 생각해 봅니다."
+   "jun_memo": "이사콰는 11월 펜딩이 작년보다 많았습니다. 45건으로 작년 11월(40건)보다 늘었고 10월보다도 많습니다. 비수기에 들어가는데도 계약되는 집이 있다는 건 반가운 일입니다.\n\n회사 브리핑에서 Eastside 가격이 버틴다고 한 건 이 페이지 숫자와 잘 안 맞았는데, 그 말에 제일 가까운 곳이 이사콰입니다. 9~11월 중간 거래가가 작년보다 1% 낮은 정도입니다. 그래도 sqft당 가격은 7% 넘게 내려서, 가격이 안 빠졌다고 하기는 어렵습니다.\n\n지난달에 펜딩이 실제 거래로 이어지는지 보고 싶다고 했는데, 11월 거래 완료는 작년 11월과 거의 같았습니다. 거래가 많지 않은 동네라 한 달 숫자로 단정하기는 조심스럽습니다. 매물은 작년보다 38% 많아서 바이어분들이 협상할 여지는 여전히 있습니다."
   },
   "Renton": {
    "name": "렌튼",
@@ -155,13 +155,13 @@
    "cls": "by",
    "sub": "새 매물이 예년보다 55% 적게 나왔습니다",
    "read": [
-    "재고 소진 기간은 3.8개월로 예년 이맘때(2.7개월)보다 42% 깁니다. 10월(4.7개월)보다는 짧아졌습니다.",
-    "판매 소요일 중간값은 27일로 예년(17일)보다 길었고, 최초 리스팅가 대비 거래가 비율은 94.7%로 예년(97.9%)보다 낮습니다.",
-    "9~11월 중간 거래가는 약 69만 달러로 작년 같은 기간보다 2.5% 내렸고, sqft당 가격은 3.6% 내렸습니다.",
+    "재고 소진 기간은 약 4개월입니다. 예년 이맘때(2개월 반 정도)보다 42% 길지만, 10월(4개월 반 정도)보다는 짧아졌습니다.",
+    "팔리기까지 걸린 기간(중간값)은 27일로 예년(17일)보다 길었습니다. 집은 처음 리스팅 가격의 약 95%에 팔렸는데, 예년에는 98% 정도였습니다.",
+    "9~11월 중간 거래가는 약 69만 달러로, 작년 같은 기간보다 3% 가까이 내렸습니다. sqft당 가격은 4% 가까이 내렸습니다.",
     "11월 거래 완료는 69건으로 작년 11월보다 25% 줄었고, 펜딩은 87건으로 9% 늘었습니다. 현재 매물은 390채로 10월(488채)보다 줄었지만 작년보다 19% 많습니다."
    ],
    "watch": "1월에 새 매물이 다시 나올 때 최초 리스팅가 대비가 97% 위로 돌아오는지, 판매 소요일이 줄어드는지",
-   "jun_memo": ""
+   "jun_memo": "렌튼은 11월에 새로 나온 리스팅이 68건으로, 작년 11월(100건)보다 훨씬 적었습니다. 그런데 펜딩은 87건으로 작년보다 오히려 많았습니다.\n\n새 매물은 적은데 계약은 이어진 거라, 제가 계속 보는 사우스 킹카운티 안에서는 11월 흐름이 괜찮은 편이었습니다. 다만 팔린 집들은 처음 내놓은 가격의 95% 정도에 거래돼서, 가격을 양보하고 판 집이 많았습니다.\n\n1월에 매물이 다시 늘면 그때도 계약이 이만큼 되는지 보려고 합니다."
   },
   "Kent": {
    "name": "켄트",
@@ -170,13 +170,13 @@
    "cls": "by",
    "sub": "판매 소요일이 42일로 예년의 두 배 수준입니다",
    "read": [
-    "재고 소진 기간은 4.2개월로 예년 이맘때(2.8개월)보다 50% 깁니다. 10월(4.5개월)보다는 짧아졌습니다.",
-    "판매 소요일 중간값은 42일로 예년(20일)보다 길었고, 최초 리스팅가 대비 거래가 비율은 95.0%로 예년(98.8%)보다 낮습니다.",
-    "9~11월 중간 거래가는 약 63만 달러로 작년 같은 기간보다 1.9% 내렸고, sqft당 가격은 0.9% 올랐습니다.",
+    "재고 소진 기간은 약 4개월입니다. 예년 이맘때(약 3개월)보다 50% 길지만, 10월(4개월 반 정도)보다는 짧아졌습니다.",
+    "팔리기까지 걸린 기간(중간값)은 42일로 예년(20일)보다 길었습니다. 집은 처음 리스팅 가격의 약 95%에 팔렸는데, 예년에는 99% 정도였습니다.",
+    "9~11월 중간 거래가는 약 63만 달러로, 작년 같은 기간보다 2% 내렸습니다. sqft당 가격은 1% 올랐습니다.",
     "11월 거래 완료는 66건으로 작년 11월보다 35% 줄었고, 펜딩은 64건으로 38% 줄었습니다. 현재 매물은 383채로 10월(431채)보다 줄었지만 작년보다 33% 많습니다."
    ],
    "watch": "1월에 새 매물이 다시 나올 때 최초 리스팅가 대비가 97% 위로 돌아오는지, 판매 소요일이 줄어드는지",
-   "jun_memo": ""
+   "jun_memo": "켄트는 사우스 킹카운티에서 11월에 계약이 제일 많이 줄어든 곳입니다. 펜딩이 64건으로 작년 11월(103건)에 한참 못 미쳤고, 팔리기까지 걸린 기간도 42일로 길어졌습니다.\n\n가격은 생각보다 덜 움직였습니다. 9~11월 중간 거래가가 작년보다 2% 정도 낮고, sqft당 가격은 작년과 거의 같습니다.\n\n회사 브리핑에 켄트 얘기는 없었고, 여기부터는 제 생각입니다. 지금 켄트에서 파시려면 처음 가격을 최근 팔린 가격에 맞추는 게 제일 중요합니다. 바이어분들은 오래 나와 있는 집부터 가격을 얘기해 보실 만합니다."
   },
   "Federal-Way": {
    "name": "페더럴웨이",
@@ -185,28 +185,28 @@
    "cls": "by",
    "sub": "판매 소요일은 48일로 늘었고, 거래 건수는 작년과 비슷합니다",
    "read": [
-    "재고 소진 기간은 4.4개월로 예년 이맘때(3.1개월)보다 41% 깁니다. 10월(5.1개월)보다는 짧아졌습니다.",
-    "판매 소요일 중간값은 48일로 예년(25일)보다 길었고, 최초 리스팅가 대비 거래가 비율은 95.0%로 예년(97.7%)보다 낮습니다.",
-    "9~11월 중간 거래가는 약 57.2만 달러로 작년 같은 기간보다 4.2% 내렸고, sqft당 가격은 0.6% 내렸습니다.",
+    "재고 소진 기간은 4개월 반 정도입니다. 예년 이맘때(약 3개월)보다 41% 길지만, 10월(약 5개월)보다는 짧아졌습니다.",
+    "팔리기까지 걸린 기간(중간값)은 48일로 예년(25일)보다 길었습니다. 집은 처음 리스팅 가격의 약 95%에 팔렸는데, 예년에는 98% 정도였습니다.",
+    "9~11월 중간 거래가는 약 57만 달러로, 작년 같은 기간보다 4% 조금 넘게 내렸습니다. sqft당 가격은 1% 가까이 내렸습니다.",
     "11월 거래 완료는 60건으로 작년 11월보다 3% 줄었고, 펜딩은 67건으로 3% 늘었습니다. 현재 매물은 308채로 10월(357채)보다 줄었지만 작년보다 48% 많습니다."
    ],
    "watch": "1월에 새 매물이 다시 나올 때 최초 리스팅가 대비가 97% 위로 돌아오는지, 판매 소요일이 줄어드는지",
-   "jun_memo": "페더럴웨이는 11월에 팔리는 속도가 눈에 띄게 느려졌어요. 판매 소요일 중간값이 48일로 10월(23일)의 두 배가 넘었고, 처음 내놓은 가격 대비 95.0%에 거래됐습니다. 매물도 작년보다 48% 많아서, 지난달까지 엇갈리던 신호가 이번 달에는 바이어 쪽으로 기울었습니다.\n\n그래도 실제 거래는 크게 약해지지 않았어요. 거래 완료는 60건으로 작년과 비슷했고(3.2% 감소), 펜딩은 오히려 3.1% 늘었습니다. sqft당 가격도 작년 수준을 지키고 있고요. 회사 브리핑에서 킹카운티 바이어들의 움직임이 여전히 살아 있다고 본 것과 같은 방향입니다.\n\n그래서 저는 바이어에게 선택권이 생겼지만, 가격이 맞는 집은 여전히 팔리는 시장으로 봅니다. 매물이 많다는 이유만으로 큰 폭의 할인을 기대하기보다는, 그 집의 가격이 주변 거래와 비교해 적절한지 보시는 게 중요하겠습니다."
+   "jun_memo": "페더럴웨이는 11월에 팔리는 속도가 확 느려졌습니다. 팔리기까지 걸린 기간이 48일로 10월(23일)의 두 배가 넘습니다.\n\n그런데 거래 자체는 줄지 않았습니다. 거래 완료 60건, 펜딩 67건으로 둘 다 작년 11월과 비슷합니다. sqft당 가격도 작년 수준입니다.\n\n오래 나와 있던 집들이 뒤늦게 팔리면서 기간이 길어진 것 같습니다. 매물이 많다고 큰 할인을 기대하기보다는, 그 집 가격이 주변에서 최근 팔린 가격과 맞는지를 먼저 보시면 좋겠습니다."
   },
   "Maple-Valley": {
    "name": "메이플밸리",
    "label": "바이어 쪽으로 뚜렷하게 기움",
    "tag": "바이어 쪽 (뚜렷)",
    "cls": "by",
-   "sub": "9~11월 중간 거래가는 작년보다 5.5% 높습니다",
+   "sub": "9~11월 중간 거래가는 작년보다 6% 가까이 높습니다",
    "read": [
-    "재고 소진 기간은 3.0개월로 예년 이맘때(2.0개월)보다 50% 깁니다. 10월(3.8개월)보다는 짧아졌습니다.",
-    "판매 소요일 중간값은 39일로 예년(30일)보다 길었고, 최초 리스팅가 대비 거래가 비율은 95.2%로 예년(97.4%)보다 낮습니다.",
-    "9~11월 중간 거래가는 약 77만 달러로 작년 같은 기간보다 5.5% 올랐고, sqft당 가격은 1.1% 올랐습니다.",
+    "재고 소진 기간은 약 3개월입니다. 예년 이맘때(약 2개월)보다 50% 길지만, 10월(약 4개월)보다는 짧아졌습니다.",
+    "팔리기까지 걸린 기간(중간값)은 39일로 예년(30일)보다 길었습니다. 집은 처음 리스팅 가격의 약 95%에 팔렸는데, 예년에는 97% 정도였습니다.",
+    "9~11월 중간 거래가는 약 77만 달러로, 작년 같은 기간보다 6% 가까이 올랐습니다. sqft당 가격은 1% 올랐습니다.",
     "11월 거래 완료는 29건으로 작년 11월보다 7% 늘었고, 펜딩은 27건으로 16% 줄었습니다. 현재 매물은 110채로 10월(137채)보다 줄었지만 작년보다 72% 많습니다. 거래 건수가 적어 한 달 숫자는 크게 흔들릴 수 있습니다."
    ],
    "watch": "거래 건수가 적어 12월 숫자도 크게 흔들릴 수 있습니다. 가격 상승이 3개월 기준으로도 이어지는지",
-   "jun_memo": ""
+   "jun_memo": "메이플밸리는 가격이 올랐습니다. 9~11월 중간 거래가가 작년보다 5% 넘게 높아서, 이 페이지 14개 도시 중에 가장 많이 올랐습니다.\n\n그런데 저는 이 숫자를 크게 믿지는 않습니다. 11월 거래가 29건뿐인 작은 시장이라, 비싼 집 몇 채만 팔려도 중간값이 올라가기 때문입니다. 매물은 110채로 작년 11월(64채)보다 훨씬 많아졌습니다. 사우스 킹카운티를 계속 보고 있어서 관심 있게 보는 동네인데, 가격이 올랐다는 숫자 하나만 보고 서두르실 필요는 없어 보입니다."
   },
   "Everett": {
    "name": "에버렛",
@@ -215,43 +215,43 @@
    "cls": "mix",
    "sub": "재고는 예년보다 많지만, 팔리는 속도와 거래가 비율은 예년 수준입니다",
    "read": [
-    "재고 소진 기간은 3.8개월로 예년 이맘때(2.5개월)보다 50% 깁니다. 10월(4.1개월)보다는 짧아졌습니다.",
-    "판매 소요일 중간값은 19일로 예년(20일)과 비슷했고, 최초 리스팅가 대비 거래가 비율은 97.7%로 예년(98.0%)과 비슷합니다.",
-    "9~11월 중간 거래가는 약 56.5만 달러로 작년 같은 기간보다 11.0% 내렸고, sqft당 가격은 2.2% 내렸습니다.",
+    "재고 소진 기간은 약 4개월입니다. 예년 이맘때(2개월 반 정도)보다 50% 길지만, 10월(약 4개월)보다는 짧아졌습니다.",
+    "팔리기까지 걸린 기간(중간값)은 19일로 예년(20일)과 비슷했습니다. 집은 처음 리스팅 가격의 약 98%에 팔렸고, 예년과 비슷한 수준입니다.",
+    "9~11월 중간 거래가는 약 57만 달러로, 작년 같은 기간보다 11% 내렸습니다. sqft당 가격은 2% 조금 넘게 내렸습니다.",
     "11월 거래 완료는 93건으로 작년 11월보다 28% 줄었고, 펜딩은 84건으로 21% 줄었습니다. 현재 매물은 482채로 10월(530채)보다 줄었지만 작년보다 23% 많습니다."
    ],
    "watch": "재고 소진 기간이 예년 수준으로 내려오는지, 9~11월 가격 하락(작년 대비 11%)이 이어지는지",
-   "jun_memo": ""
+   "jun_memo": "에버렛은 이번 달 17개 지역 중에 유일하게 신호가 엇갈린 곳입니다. 매물은 작년보다 많은데 팔린 집들은 빨리, 처음 가격에 가깝게 팔렸습니다. 처음 내놓은 가격의 98% 가까이에 거래돼서 14개 도시 중 가장 높았고, 팔리기까지 걸린 기간도 19일로 작년 11월(24일)보다 짧았습니다.\n\n대신 9~11월 중간 거래가는 작년보다 11% 낮습니다. sqft당 가격은 2% 내린 정도라, 작은 집이나 낮은 가격대 위주로 팔린 영향도 있어 보입니다. 가격을 잘 맞춘 집은 금방 팔리는 시장입니다."
   },
   "Lynnwood": {
    "name": "린우드",
    "label": "바이어 쪽으로 뚜렷하게 기움",
    "tag": "바이어 쪽 (뚜렷)",
    "cls": "by",
-   "sub": "펜딩은 작년보다 늘었지만, 거래가 비율이 95.1%로 내려갔습니다",
+   "sub": "펜딩은 작년보다 늘었지만, 거래가 비율이 95% 정도로 내려갔습니다",
    "read": [
-    "재고 소진 기간은 3.9개월로 예년 이맘때(2.2개월)보다 75% 깁니다. 10월(4.2개월)보다는 짧아졌습니다.",
-    "판매 소요일 중간값은 19일로 예년(16일)보다 길었고, 최초 리스팅가 대비 거래가 비율은 95.1%로 예년(98.3%)보다 낮습니다.",
-    "9~11월 중간 거래가는 약 66.5만 달러로 작년 같은 기간보다 2.2% 내렸고, sqft당 가격은 7.9% 내렸습니다.",
+    "재고 소진 기간은 약 4개월입니다. 예년 이맘때(약 2개월)보다 75% 길지만, 10월(약 4개월)보다는 짧아졌습니다.",
+    "팔리기까지 걸린 기간(중간값)은 19일로 예년(16일)보다 길었습니다. 집은 처음 리스팅 가격의 약 95%에 팔렸는데, 예년에는 98% 정도였습니다.",
+    "9~11월 중간 거래가는 약 67만 달러로, 작년 같은 기간보다 2% 조금 넘게 내렸습니다. sqft당 가격은 8% 내렸습니다.",
     "11월 거래 완료는 55건으로 작년 11월보다 34% 줄었고, 펜딩은 81건으로 27% 늘었습니다. 현재 매물은 333채로 10월(370채)보다 줄었지만 작년보다 62% 많습니다."
    ],
    "watch": "펜딩 증가가 12월 거래 완료로 이어지는지, 거래가 비율이 다시 97% 위로 오르는지",
-   "jun_memo": "린우드는 11월에 조금 달라졌어요. 10월에는 처음 내놓은 가격의 98% 이상에 거래됐는데, 11월에는 95.1%로 내려왔습니다. 신규 매물이 120건으로 작년 11월의 두 배 넘게 나오면서 바이어들의 선택지가 넓어진 영향이 있다고 봐요.\n\n그래도 바이어들의 관심은 이어지고 있습니다. 11월 펜딩은 81건으로 작년보다 27% 늘었고 10월보다도 많았어요. 판매 소요일 중간값도 19일로 작년과 같습니다. 회사 브리핑에서 스노호미시를 구매 부담이 상대적으로 덜한 시장으로 본 것과도 맞는 흐름이라고 생각해요.\n\n아직 단정하기는 이르지만, 라이트레일로 출퇴근이 편해진 점도 이런 관심에 영향을 주고 있는 건 아닐까 하는 생각이 들어요. 늘어난 펜딩이 12월 거래로 이어지는지, 거래가 비율이 다시 올라오는지 관심 있게 보려고 합니다."
+   "jun_memo": "린우드는 11월에 계약이 눈에 띄게 늘었습니다. 펜딩이 81건으로 작년 11월(64건)보다 27% 많고, 이 페이지 14개 도시 중에 제일 많이 늘었습니다.\n\n대신 셀러분들께는 조건이 나빠졌습니다. 새로 나온 리스팅이 120건으로 작년 11월의 두 배가 넘었습니다. 지난달까지는 처음 내놓은 가격에 가깝게 팔리던 곳인데, 11월에는 그 비율이 95%로 내려왔습니다.\n\n회사 브리핑에서 린우드를 따로 다루지는 않았지만, 스노호미시를 구매 여력이 좋은 시장으로 본 얘기는 린우드에 잘 맞는 것 같습니다. 라이트레일로 출퇴근이 편해진 것도 바이어들이 찾는 이유가 아닐까 계속 생각하고 있습니다. 늘어난 펜딩이 12월 거래로 이어지는지 보려고 합니다."
   },
   "Bothell": {
    "name": "보텔",
    "label": "바이어 쪽으로 뚜렷하게 기움",
    "tag": "바이어 쪽 (뚜렷)",
    "cls": "by",
-   "sub": "거래가 작년의 절반 수준으로 줄었고, 거래가 비율은 92.0%입니다",
+   "sub": "거래가 작년의 절반 수준으로 줄었고, 거래가 비율은 92% 정도입니다",
    "read": [
-    "재고 소진 기간은 4.2개월로 예년 이맘때(2.3개월)보다 84% 깁니다. 10월(4.9개월)보다는 짧아졌습니다.",
-    "판매 소요일 중간값은 33일로 예년(14일)보다 길었고, 최초 리스팅가 대비 거래가 비율은 92.0%로 예년(99.0%)보다 낮습니다.",
-    "9~11월 중간 거래가는 약 88.5만 달러로 작년 같은 기간보다 10.3% 내렸고, sqft당 가격은 10.8% 내렸습니다.",
+    "재고 소진 기간은 약 4개월입니다. 예년 이맘때(2개월 반 정도)보다 84% 길지만, 10월(약 5개월)보다는 짧아졌습니다.",
+    "팔리기까지 걸린 기간(중간값)은 33일로 예년(14일)보다 길었습니다. 집은 처음 리스팅 가격의 약 92%에 팔렸는데, 예년에는 99% 정도였습니다.",
+    "9~11월 중간 거래가는 약 89만 달러로, 작년 같은 기간보다 10% 조금 넘게 내렸습니다. sqft당 가격은 11% 가까이 내렸습니다.",
     "11월 거래 완료는 56건으로 작년 11월보다 49% 줄었고, 펜딩은 71건으로 42% 줄었습니다. 현재 매물은 453채로 10월(549채)보다 줄었지만 작년보다 36% 많습니다."
    ],
    "watch": "거래가 비율 92%가 한 달 현상인지, 12월에도 이어지는지",
-   "jun_memo": ""
+   "jun_memo": "보텔은 11월 숫자가 이 페이지 14개 도시 중에 제일 약했습니다. 거래 완료가 56건으로 작년 11월(109건)의 절반 수준이고, 펜딩도 42% 줄었습니다.\n\n팔린 집들도 처음 내놓은 가격의 92%에 거래됐습니다. 작년 11월에는 99% 가까이 받던 곳입니다.\n\n회사 브리핑에는 보텔 얘기가 없었습니다. 한 달이 유난히 나빴을 수도 있어서 12월까지 보고 싶습니다. 그래도 지금 보텔에서 집을 보시는 분들은 가격을 적극적으로 얘기해 보셔도 되는 때입니다."
   },
   "Tacoma": {
    "name": "타코마",
@@ -260,13 +260,13 @@
    "cls": "by",
    "sub": "가격은 작년 수준이지만, 판매 소요일이 37일로 늘었습니다",
    "read": [
-    "재고 소진 기간은 3.6개월로 예년 이맘때(2.9개월)보다 22% 깁니다. 10월(3.8개월)보다는 짧아졌습니다.",
-    "판매 소요일 중간값은 37일로 예년(18일)보다 길었고, 최초 리스팅가 대비 거래가 비율은 96.3%로 예년(98.8%)보다 낮습니다.",
-    "9~11월 중간 거래가는 약 48.9만 달러로 작년 같은 기간보다 0.8% 올랐고, sqft당 가격은 5.3% 내렸습니다.",
+    "재고 소진 기간은 3개월 반 정도입니다. 예년 이맘때(약 3개월)보다 22% 길지만, 10월(약 4개월)보다는 짧아졌습니다.",
+    "팔리기까지 걸린 기간(중간값)은 37일로 예년(18일)보다 길었습니다. 집은 처음 리스팅 가격의 약 96%에 팔렸는데, 예년에는 99% 정도였습니다.",
+    "9~11월 중간 거래가는 약 49만 달러로, 작년 같은 기간보다 1% 가까이 올랐습니다. sqft당 가격은 5% 조금 넘게 내렸습니다.",
     "11월 거래 완료는 180건으로 작년 11월보다 27% 줄었고, 펜딩은 222건으로 6% 줄었습니다. 현재 매물은 973채로 10월(1,064채)보다 줄었지만 작년보다 22% 많습니다."
    ],
    "watch": "1월에 새 매물이 다시 나올 때 최초 리스팅가 대비가 97% 위로 돌아오는지, 판매 소요일이 줄어드는지",
-   "jun_memo": "타코마도 계속 보고 있는 지역입니다. 9~11월 중간 거래가는 약 48만 9천 달러로 작년보다 0.8% 높아서, 가격은 계속 버티고 있어요. 회사 브리핑에서 피어스의 거래가가 작년보다 오르는 흐름이라고 본 것과 같은 방향입니다.\n\n다만 11월에는 지난달과 다른 모습도 보였습니다. 10월에는 신규 매물이 작년보다 줄었는데, 11월에는 오히려 21% 늘었어요. 판매 소요일 중간값도 37일로 작년(25일)보다 길어졌습니다. 그래도 매물은 10월보다 9% 줄었고, 펜딩도 작년과 큰 차이가 없었어요(5.5% 감소).\n\n그렇다고 집값이 전반적으로 오르고 있다고 보기는 아직 이릅니다. 다만 지금 정도의 거래가 유지되고 매물도 더 늘지 않는다면, 큰 폭의 추가 조정보다는 현재 가격대에서 버티는 흐름이 이어지지 않을까 생각합니다."
+   "jun_memo": "타코마는 계속 보고 있는 곳인데, 중간 거래가가 작년 수준을 지키고 있습니다. 9~11월 기준 약 48만 9천 달러로 작년보다 1% 가까이 높습니다. 회사 브리핑에서 타코마를 따로 얘기하진 않았지만, 피어스 가격이 작년보다 높다는 얘기와 같은 그림입니다. 다만 sqft당 가격은 5% 정도 내렸으니 집값이 오르고 있다고 보기는 아직 이릅니다.\n\n속도는 느려졌습니다. 팔리기까지 걸린 기간이 37일로 작년 11월(25일)보다 길고, 10월에는 작년보다 적게 나오던 신규 리스팅이 11월에는 작년보다 21% 많았습니다.\n\n그래도 펜딩은 222건으로 10월(226건)과 거의 같았습니다. 이 정도 계약이 이어지고 매물이 더 쌓이지 않으면 지금 가격대에서 버티지 않을까 생각합니다."
   }
  },
  "en": {
@@ -288,224 +288,226 @@
     "tag": "Buyers (strong)",
     "sub": "Days on market rose to 26, so all three signals now lean toward buyers",
     "read": [
-     "Months of inventory is 4.2, 37% above the usual level for this time of year (3.1). That is down from 4.9 in October.",
-     "The median home took 26 days to sell, longer than the usual 17, and sold at 95.9% of its original list price, below the usual 98.4%.",
-     "The November median sale price was $785K, down 4.3% from the same period last year, while price per square foot fell 6.8%.",
+     "Months of inventory is about 4 months, 37% above the usual level for this time of year (about 3 months). That is down from about 5 months in October.",
+     "The median home took 26 days to sell, longer than the usual 17, and sold for about 96% of its original list price, compared with about 98% in a typical year.",
+     "The November median sale price was $785K, down just over 4% from the same period last year. Price per square foot fell nearly 7%.",
      "Closed sales in November were 1,316, down 23% from last November, and pending sales were 1,392, down 14%. Active listings fell to 7,975 from 9,509 in October but remain 26% above last year."
     ],
     "watch": "Whether sale-to-original-list climbs back above 97% and days on market shorten when new listings return in January",
-    "jun_memo": "I still see King County as a market where buyers have room to compare homes and discuss price. November inventory was 7,975 listings, down 16% from October but still 26% above last November, and homes sold at 95.9% of their original list price. Pending sales were down 14.5% from last year, and closed sales were down 23.1%.\n\nThe company briefing noted that, amid the seasonal slowdown, new listings are declining less than the post-2022 average and buyers remain active. November's numbers back that up: new listings were nearly flat compared with last November (up 1.6%), and pending sales fell less than usual during Thanksgiving week.\n\nMany sellers also pulled their listings as the year wound down. In the weekly counts for the four weeks of November, cancellations and expirations totaled 1,378, more than the 1,202 new listings. The company read many of these as temporary withdrawals by sellers planning to relist in January. If the same home comes back in January, look at its earlier price and total time on the market.\n\nSouth King County slowed in November. Median days on market reached 42 in Kent and 48 in Federal Way. Even so, Federal Way's closed and pending sales were close to last year, and Maple Valley's Sep–Nov median sale price was 5.5% above last year. Rather than relying on the countywide picture, I'll keep watching how well contracts hold up by neighborhood and price range."
+    "jun_memo": "What stood out most in King County this November was how many listings came off the market. In the weekly counts for the four weeks of November, 1,378 listings were canceled or expired, while 1,202 new ones came on. The company briefing read these as temporary pulls by sellers who plan to relist in January, and I see it the same way.\n\nThe briefing also said King County is slowing with the season but buyers are still active. As I wrote in my Thanksgiving week update, buyers did stay busier than I expected through the holiday, so that fits. Still, pending sales for the full month were 14% below last November, so \"active\" doesn't mean as busy as a year ago.\n\nInventory is down 16% from October but still 26% above last November. Buyers have time to compare homes and talk price. If a home comes back in January looking like a new listing, check what it was listed for before and how long it was on the market.\n\nI'm still watching South King County. In November, pending sales edged up from last year in Renton and Federal Way and dropped sharply in Kent, so it really depends on the neighborhood."
    },
    "Snohomish": {
     "label": "Clearly leaning toward buyers",
     "tag": "Buyers (strong)",
     "sub": "Sales are down 29% from last year while inventory is up 42%",
     "read": [
-     "Months of inventory is 3.8, 58% above the usual level for this time of year (2.4). That is down from 4.3 in October.",
-     "The median home took 26 days to sell, longer than the usual 18, and sold at 96.2% of its original list price, below the usual 98.5%.",
-     "The November median sale price was $672K, down 3.7% from the same period last year, while price per square foot fell 5.6%.",
+     "Months of inventory is about 4 months, 58% above the usual level for this time of year (about 2 and a half months). That is down from about 4 and a half months in October.",
+     "The median home took 26 days to sell, longer than the usual 18, and sold for about 96% of its original list price, compared with about 99% in a typical year.",
+     "The November median sale price was $672K, down nearly 4% from the same period last year. Price per square foot fell nearly 6%.",
      "Closed sales in November were 513, down 29% from last November, and pending sales were 603, down 15%. Active listings fell to 2,992 from 3,455 in October but remain 42% above last year."
     ],
     "watch": "Whether sale-to-original-list climbs back above 97% and days on market shorten when new listings return in January",
-    "jun_memo": "November's monthly numbers show Snohomish County still adjusting. Inventory is 42% above last November, closed sales are down 29%, and median days on market rose to 26 from 24 a year ago.\n\nPrices, though, are holding up better than many expected. The company briefing said prices are holding at 2023 levels rather than falling back to 2019 levels as some feared, and the NWMLS numbers agree: November's median sale price was about $672K, close to November 2023 (about $679K). That's 3.7% below last November.\n\nThat's why I still see Snohomish as a relatively more affordable alternative. Some cities, like Lynnwood, have more pending sales than last year, so the county shouldn't be viewed as one market. It's too early to talk about a recovery, but for buyers who have held off because of prices, this is a good time to compare options without rushing."
+    "jun_memo": "Snohomish County prices are holding around their 2023 level. The company briefing said prices haven't fallen back to 2019 levels and are holding around 2023 levels, and November's median sale price was about $672K, close to November 2023 (about $679K). That's nearly 4% below last November.\n\nBut sales are slow. Closed sales were 29% below last November, and as the briefing noted, homes are taking a little longer to sell. Inventory is 42% higher than a year ago.\n\nSo if prices have kept you on the sidelines, this is a good time to compare homes without rushing. The briefing also pointed to Snohomish's affordability. It does vary by city. Lynnwood's pending sales were up from last year, while Everett's median sale price for September through November was 11% lower."
    },
    "Pierce": {
     "label": "Clearly leaning toward buyers",
     "tag": "Buyers (strong)",
     "sub": "Prices held near last year's level, but homes took 39 days to sell",
     "read": [
-     "Months of inventory is 3.9, 18% above the usual level for this time of year (3.3). That is down from 4.3 in October.",
-     "The median home took 39 days to sell, longer than the usual 25, and sold at 96.3% of its original list price, below the usual 98.2%.",
-     "The November median sale price was $553K, nearly unchanged from the same period last year, while price per square foot fell 2.6%.",
+     "Months of inventory is about 4 months, 18% above the usual level for this time of year (about 3 and a half months). That is down from about 4 and a half months in October.",
+     "The median home took 39 days to sell, longer than the usual 25, and sold for about 96% of its original list price, compared with about 98% in a typical year.",
+     "The November median sale price was $553K, nearly unchanged from the same period last year. Price per square foot fell nearly 3%.",
      "Closed sales in November were 704, down 15% from last November, and pending sales were 733, down 13%. Active listings fell to 3,654 from 4,102 in October but remain 16% above last year."
     ],
     "watch": "Whether sale-to-original-list climbs back above 97% and days on market shorten when new listings return in January",
-    "jun_memo": "Pierce County remains an area I'm watching closely. The company briefing described Pierce prices and sales rising from last year, in contrast with Snohomish. November's NWMLS numbers show prices holding, as the briefing said: the median sale price was about $553K, 0.5% above last November.\n\nSales haven't caught up yet, though. Closed sales were down 15% and pending sales 13% from last year, and median days on market rose to 39 from 32 a year ago. New listings came in 5% below last year, but inventory is still 16% higher.\n\nI'm encouraged that prices are holding, and I'll be watching whether contracts keep pace when listings return in January. Seeing Pierce pending sales far outnumber new listings during Thanksgiving week was a good sign."
+    "jun_memo": "For Pierce County, the company briefing and November's NWMLS numbers were pretty far apart. The briefing said that, unlike Snohomish, Pierce prices and sales volume are up from last year and homes are selling much faster. It also noted that last year was weak, which makes the comparison easier.\n\nIn November's NWMLS numbers, only the price part held up. The median sale price was slightly above last November, but closed sales fell 15% and homes took 39 days to sell, longer than a year ago. The briefing may be looking at a different period or measure.\n\nEven so, Pierce is the only one of the three counties where prices matched last year, so I'm keeping my eye on it. The question is whether sales catch up while prices hold."
    },
    "Seattle": {
     "label": "Clearly leaning toward buyers",
     "tag": "Buyers (strong)",
     "sub": "Homes sold more slowly than in October and further below their original price",
     "read": [
-     "Months of inventory is 4.2, 21% above the usual level for this time of year (3.5). That is down from 4.9 in October.",
-     "The median home took 20 days to sell, longer than the usual 16, and sold at 97.6% of its original list price, below the usual 98.8%.",
-     "The Sep–Nov median sale price was $838K, down 3.2% from the same period last year, while price per square foot fell 5.4%.",
+     "Months of inventory is about 4 months, 21% above the usual level for this time of year (about 3 and a half months). That is down from about 5 months in October.",
+     "The median home took 20 days to sell, longer than the usual 16, and sold for about 98% of its original list price, compared with about 99% in a typical year.",
+     "The Sep–Nov median sale price was $838K, down just over 3% from the same period last year. Price per square foot fell just over 5%.",
      "Closed sales in November were 461, down 25% from last November, and pending sales were 485, down 17%. Active listings fell to 2,966 from 3,541 in October but remain 12% above last year."
     ],
     "watch": "Whether days on market returns to about two weeks as in October, and whether sale-to-original-list recovers to 98%",
-    "jun_memo": "I see Seattle as a market where buyers still act on homes with the right price and condition, even with more inventory. Homes sold a bit more slowly in November than in October. Median days on market rose from 12 to 20, and the sale-to-original-list ratio slipped from 98.4% to 97.6%. Even so, only Everett sold closer to original list price among the cities this month.\n\nThe company briefing also said King County buyers remain active, and pending sales in the Seattle area fell less than usual during Thanksgiving week. Still, November pending sales were 17% below last year, so it's too early to say the year-end numbers mark a change in direction.\n\nBuyers can benefit from reviewing the price history of homes that have been on the market for a while or have been relisted. Sellers should prepare based on recent sales of similar homes and the listings they'll be competing with."
+    "jun_memo": "Seattle homes sold more slowly than in October. Median days on market went from 12 to 20. That matches last November, so a lot of it looks seasonal. Homes still sold at about 98% of their original list price, second only to Everett among the 14 cities on this page.\n\nThe company briefing didn't cover Seattle on its own this time. Buyers across King County were busier than I expected over Thanksgiving week, but for the full month, Seattle's pending sales were 17% below last November. It's too early to say the mood has changed.\n\nI still see Seattle as a market where buyers move on homes with the right price and condition. Sellers, set your starting price off what similar homes actually sold for recently. Buyers, look at the price history on homes that have been sitting."
    },
    "Bellevue": {
     "label": "Clearly leaning toward buyers",
     "tag": "Buyers (strong)",
-    "sub": "Longest months of inventory among the 14 cities; sale-to-original-list at 93.4%",
+    "sub": "Longest months of inventory among the 14 cities; sale-to-original-list at about 93%",
     "read": [
-     "Months of inventory is 5.1, 78% above the usual level for this time of year (2.9). That is down from 5.8 in October.",
-     "The median home took 23 days to sell, longer than the usual 14, and sold at 93.4% of its original list price, below the usual 98.0%.",
-     "The Sep–Nov median sale price was $1.36M, down 6.9% from the same period last year, while price per square foot fell 8.4%.",
+     "Months of inventory is about 5 months, 78% above the usual level for this time of year (about 3 months). That is down from about 6 months in October.",
+     "The median home took 23 days to sell, longer than the usual 14, and sold for about 93% of its original list price, compared with about 98% in a typical year.",
+     "The Sep–Nov median sale price was $1.36M, down 7% from the same period last year. Price per square foot fell just over 8%.",
      "Closed sales in November were 60, down 31% from last November, and pending sales were 78, down 5%. Active listings fell to 552 from 642 in October but remain 55% above last year."
     ],
     "watch": "Whether sale-to-original-list returns above 95% and sales recover to last year's level as inventory rebuilds in January",
-    "jun_memo": "Buyers in Bellevue are still somewhat cautious, but inventory keeps coming down. November listings totaled 552, continuing a decline since July (727), and were 14% below October.\n\nThe company briefing also described Eastside inventory falling, pending sales holding up and median prices staying firm. This page's November monthly numbers call for more caution: inventory is still 55% above last November, and homes sold at 93.4% of original list price, among the lowest of the 14 cities. The Sep–Nov median sale price was about $1.36M, 6.9% below last year. The company's figures and this page's numbers are measured differently, so it's more useful to compare the direction than each individual figure.\n\nFor now, I see a market where sellers can't hold firm on price and buyers have room to negotiate. Pending sales were close to last November (down 4.9%), though, so buyers are still moving on homes that are priced right. I want to see whether inventory keeps falling into January and whether the sale-to-list ratio starts to climb back."
+    "jun_memo": "Bellevue's inventory has fallen four months in a row since July and stood at 552 in November. Last month I said fewer listings alone didn't mean demand was coming back. In November there were more new listings (112) than pending sales (78), and inventory still fell. As the company briefing said, it looks like a lot of sellers pulled their listings at year-end.\n\nThe briefing also described the Eastside, Bellevue and Kirkland included, as having fewer listings than last year and prices that are holding. This page's NWMLS numbers don't show that for Bellevue. Listings are 55% above last November, and homes sold at about 93% of their original list price. My guess is the briefing is drawing the Eastside differently or using a different measure.\n\nSo Bellevue is still a market where sellers can't hold firm on price. Pending sales were close to last November, though. I'm curious how much inventory we'll see once those homes come back in January."
    },
    "Kirkland": {
     "label": "Clearly leaning toward buyers",
     "tag": "Buyers (strong)",
-    "sub": "The Sep–Nov median sale price is 9.8% below last year",
+    "sub": "The Sep–Nov median sale price is about 10% below last year",
     "read": [
-     "Months of inventory is 4.5, 59% above the usual level for this time of year (2.8). That is down from 5.0 in October.",
-     "The median home took 20 days to sell, longer than the usual 17, and sold at 95.6% of its original list price, below the usual 98.0%.",
-     "The Sep–Nov median sale price was $1.20M, down 9.8% from the same period last year, while price per square foot fell 9.0%.",
+     "Months of inventory is about 4 and a half months, 59% above the usual level for this time of year (about 3 months). That is down from about 5 months in October.",
+     "The median home took 20 days to sell, longer than the usual 17, and sold for about 96% of its original list price, compared with about 98% in a typical year.",
+     "The Sep–Nov median sale price was $1.20M, down nearly 10% from the same period last year. Price per square foot fell 9%.",
      "Closed sales in November were 76, down 29% from last November, and pending sales were 72, down 19%. Active listings fell to 503 from 562 in October but remain 45% above last year."
     ],
     "watch": "Whether sale-to-original-list climbs back above 97% and days on market shorten when new listings return in January",
-    "jun_memo": "Lately, I've continued to watch the 98034 area of Kirkland. More homes under $1 million are coming onto the market, giving buyers in that price range more options. I suspect that's part of why the Sep–Nov median sale price, at $1.20M, was 9.8% below last year.\n\nNovember's numbers were a bit heavy. Pending sales were 72, down 19% from last year, and inventory is 45% above last November. Still, median days on market was 20, shorter than a year ago (27), and homes sold at 95.6% of original list price, the highest among Eastside cities. That's in line with the company briefing's view that Eastside listings are being absorbed quickly.\n\nHomes across Kirkland are not all in the same situation. Right now, it helps to look at each neighborhood and price range separately."
+    "jun_memo": "In Kirkland, I'm still watching the 98034 area. More homes under $1 million have been coming on the market there, which gives buyers in that price range more to choose from.\n\nThe company briefing grouped Kirkland with Bellevue as an Eastside market with fewer listings than last year and prices that are holding, but Kirkland's NWMLS numbers look different. Inventory is 45% above last November, and the median sale price for September through November was nearly 10% lower. Homes are selling faster, though. They took 20 days to sell, a week less than last November.\n\nNot every part of Kirkland is in the same spot. It helps to look at it by neighborhood and price range."
    },
    "Redmond": {
     "label": "Clearly leaning toward buyers",
     "tag": "Buyers (strong)",
-    "sub": "Sale-to-original-list fell further, to 93.8%",
+    "sub": "Sale-to-original-list fell further, to about 94%",
     "read": [
-     "Months of inventory is 4.0, 97% above the usual level for this time of year (2.0). That is down from 5.0 in October.",
-     "The median home took 22 days to sell, longer than the usual 14, and sold at 93.8% of its original list price, below the usual 98.7%.",
-     "The Sep–Nov median sale price was $1.23M, down 9.3% from the same period last year, while price per square foot fell 5.1%.",
+     "Months of inventory is about 4 months, 97% above the usual level for this time of year (about 2 months). That is down from about 5 months in October.",
+     "The median home took 22 days to sell, longer than the usual 14, and sold for about 94% of its original list price, compared with about 99% in a typical year.",
+     "The Sep–Nov median sale price was $1.23M, down just over 9% from the same period last year. Price per square foot fell 5%.",
      "Closed sales in November were 41, down 31% from last November, and pending sales were 46, down 21%. Active listings fell to 261 from 338 in October but remain 52% above last year. Sales counts are small, so monthly figures can swing widely."
     ],
-    "watch": "Whether the 93.8% sale-to-original-list ratio holds in December, and whether inventory keeps falling",
-    "jun_memo": ""
+    "watch": "Whether a sale-to-original-list ratio near 94% holds in December, and whether inventory keeps falling",
+    "jun_memo": "The company briefing didn't have anything specific on Redmond this time, so this is just my read of the NWMLS numbers.\n\nHomes that sold in November went for roughly 94% of their original list price. A year ago that was 97%, so sellers gave up a fair amount. The median sale price for September through November was also about 9% below last year.\n\nKeep in mind there were only 41 sales in the month, so a few homes can move the numbers a lot. Inventory dropped noticeably from October, so I want to see whether homes keep selling this far below list in December before I read too much into it. If you're shopping in Redmond right now, look at what homes have actually sold for before you look at list prices."
    },
    "Sammamish": {
     "label": "Clearly leaning toward buyers",
     "tag": "Buyers (strong)",
-    "sub": "Days on market rose to 45 and sale-to-original-list is 92.2%",
+    "sub": "Days on market rose to 45 and sale-to-original-list is about 92%",
     "read": [
-     "Months of inventory is 3.8, 109% above the usual level for this time of year (1.8). That is down from 5.1 in October.",
-     "The median home took 45 days to sell, longer than the usual 14, and sold at 92.2% of its original list price, below the usual 98.1%.",
-     "The Sep–Nov median sale price was $1.49M, down 6.9% from the same period last year, while price per square foot fell 8.6%.",
+     "Months of inventory is about 4 months, 109% above the usual level for this time of year (about 2 months). That is down from about 5 months in October.",
+     "The median home took 45 days to sell, longer than the usual 14, and sold for about 92% of its original list price, compared with about 98% in a typical year.",
+     "The Sep–Nov median sale price was $1.49M, down 7% from the same period last year. Price per square foot fell nearly 9%.",
      "Closed sales in November were 37, up 16% from last November, and pending sales were 25, down 19%. Active listings fell to 189 from 254 in October but remain 95% above last year. Sales counts are small, so monthly figures can swing widely."
     ],
     "watch": "Whether days on market stay in the 40s into January, and whether sale-to-original-list recovers above 95%",
-    "jun_memo": "Sammamish listings have fallen steadily from 321 in July to 189 in November and appear to be past their peak. Closed sales also rose to 37 in November, up 16% from last year. That's in line with the company briefing's view that Eastside inventory is shrinking.\n\nThere's still plenty of room to negotiate, though. Homes sold at 92.2% of their original list price, and median days on market rose to 45 from 20 in October. November pending sales were 25, down 19% from last year. I'll be watching whether inventory keeps declining into January."
+    "jun_memo": "I think Sammamish inventory is past its peak. It has kept falling since July and was down to 189 in November. Closed sales were 37, up from 32 last November.\n\nBut the terms still favor buyers. Homes sold at roughly 92% of their original list price and took 45 days to sell. It looks like homes that had been sitting finally sold after price cuts. Pending sales, which were above last year in October, came in below last year this time. I wouldn't raise an asking price just because inventory is down. Sellers are better off pricing from what has actually sold recently."
    },
    "Issaquah": {
     "label": "Clearly leaning toward buyers",
     "tag": "Buyers (strong)",
     "sub": "Pending sales are up from last year, but all three signals lean toward buyers",
     "read": [
-     "Months of inventory is 3.8, 48% above the usual level for this time of year (2.6). That is down from 4.7 in October.",
-     "The median home took 26 days to sell, longer than the usual 19, and sold at 95.0% of its original list price, below the usual 97.9%.",
-     "The Sep–Nov median sale price was $1.05M, down 1.1% from the same period last year, while price per square foot fell 7.5%.",
+     "Months of inventory is about 4 months, 48% above the usual level for this time of year (about 2 and a half months). That is down from about 4 and a half months in October.",
+     "The median home took 26 days to sell, longer than the usual 19, and sold for about 95% of its original list price, compared with about 98% in a typical year.",
+     "The Sep–Nov median sale price was $1.05M, down 1% from the same period last year. Price per square foot fell nearly 8%.",
      "Closed sales in November were 39, about the same as last November, and pending sales were 45, up 12%. Active listings fell to 194 from 244 in October but remain 38% above last year. Sales counts are small, so monthly figures can swing widely."
     ],
     "watch": "Whether the rise in pending sales turns into closed sales in December",
-    "jun_memo": "One thing I like about Issaquah is that pending sales were up from last year again in November. Pending sales reached 45, 12.5% above last November and up from October. It's encouraging to see homes still going under contract as we move into the slower season.\n\nLast month I said I wanted to see whether those pending sales would turn into closings. November closed sales were 39, nearly the same as last year, and median days on market fell to 26 from 33 in October. That's in line with the company briefing's view that Eastside buyer demand remains solid.\n\nInventory is still 38% above last year and homes sold at 95.0% of original list price, so buyers do have room to negotiate. With relatively few transactions, I'm careful about drawing conclusions from one month, but I think the mood may be gradually changing."
+    "jun_memo": "Issaquah's pending sales were up from last year in November. There were 45, compared with 40 last November, and more than in October. It's good to see homes still going under contract as we head into the slow season.\n\nThe company briefing's view that Eastside prices are holding didn't match this page's numbers very well, but Issaquah comes closest. Its median sale price for September through November was only about 1% below last year. But price per square foot fell more than 7%, so I wouldn't say prices haven't slipped.\n\nLast month I said I wanted to see whether pending sales would turn into closings, and November's closed sales came in about even with last November. Issaquah doesn't have many sales, so I'm careful about reading too much into one month. Inventory is 38% above last year, so buyers still have room to negotiate."
    },
    "Renton": {
     "label": "Clearly leaning toward buyers",
     "tag": "Buyers (strong)",
     "sub": "New listings came in 55% below the usual level",
     "read": [
-     "Months of inventory is 3.8, 42% above the usual level for this time of year (2.7). That is down from 4.7 in October.",
-     "The median home took 27 days to sell, longer than the usual 17, and sold at 94.7% of its original list price, below the usual 97.9%.",
-     "The Sep–Nov median sale price was $690K, down 2.5% from the same period last year, while price per square foot fell 3.6%.",
+     "Months of inventory is about 4 months, 42% above the usual level for this time of year (about 2 and a half months). That is down from about 4 and a half months in October.",
+     "The median home took 27 days to sell, longer than the usual 17, and sold for about 95% of its original list price, compared with about 98% in a typical year.",
+     "The Sep–Nov median sale price was $690K, down nearly 3% from the same period last year. Price per square foot fell nearly 4%.",
      "Closed sales in November were 69, down 25% from last November, and pending sales were 87, up 9%. Active listings fell to 390 from 488 in October but remain 19% above last year."
     ],
     "watch": "Whether sale-to-original-list climbs back above 97% and days on market shorten when new listings return in January",
-    "jun_memo": ""
+    "jun_memo": "Renton had far fewer new listings in November: 68, compared with 100 last November. Pending sales, on the other hand, came in at 87, more than last year.\n\nNew listings were scarce but contracts kept coming, which made Renton one of the steadier spots in South King County, an area I keep watching. Homes sold at about 95% of their original list price, though, so a lot of sellers gave ground on price to get there.\n\nWhen more listings come back in January, I'll be looking at whether contracts keep up at this pace."
    },
    "Kent": {
     "label": "Clearly leaning toward buyers",
     "tag": "Buyers (strong)",
     "sub": "Days on market reached 42, about twice the usual",
     "read": [
-     "Months of inventory is 4.2, 50% above the usual level for this time of year (2.8). That is down from 4.5 in October.",
-     "The median home took 42 days to sell, longer than the usual 20, and sold at 95.0% of its original list price, below the usual 98.8%.",
-     "The Sep–Nov median sale price was $630K, down 1.9% from the same period last year, while price per square foot rose 0.9%.",
+     "Months of inventory is about 4 months, 50% above the usual level for this time of year (about 3 months). That is down from about 4 and a half months in October.",
+     "The median home took 42 days to sell, longer than the usual 20, and sold for about 95% of its original list price, compared with about 99% in a typical year.",
+     "The Sep–Nov median sale price was $630K, down 2% from the same period last year. Price per square foot rose 1%.",
      "Closed sales in November were 66, down 35% from last November, and pending sales were 64, down 38%. Active listings fell to 383 from 431 in October but remain 33% above last year."
     ],
     "watch": "Whether sale-to-original-list climbs back above 97% and days on market shorten when new listings return in January",
-    "jun_memo": ""
+    "jun_memo": "Kent saw the biggest drop in contracts in South King County in November. Pending sales were 64, well short of the 103 last November, and homes took 42 days to sell.\n\nPrices have moved less than I expected. The median sale price for September through November was roughly 2% below last year, and price per square foot was about the same.\n\nKent wasn't part of the company briefing, so this part is just my view. If you're selling in Kent right now, pricing in line with recent sales from day one matters more than anything. If you're buying, the homes that have been sitting are where I'd start a price conversation."
    },
    "Federal-Way": {
     "label": "Clearly leaning toward buyers",
     "tag": "Buyers (strong)",
     "sub": "Days on market rose to 48 while sales were close to last year",
     "read": [
-     "Months of inventory is 4.4, 41% above the usual level for this time of year (3.1). That is down from 5.1 in October.",
-     "The median home took 48 days to sell, longer than the usual 25, and sold at 95.0% of its original list price, below the usual 97.7%.",
-     "The Sep–Nov median sale price was $572K, down 4.2% from the same period last year, while price per square foot fell 0.6%.",
+     "Months of inventory is about 4 and a half months, 41% above the usual level for this time of year (about 3 months). That is down from about 5 months in October.",
+     "The median home took 48 days to sell, longer than the usual 25, and sold for about 95% of its original list price, compared with about 98% in a typical year.",
+     "The Sep–Nov median sale price was $572K, down just over 4% from the same period last year. Price per square foot fell nearly 1%.",
      "Closed sales in November were 60, down 3% from last November, and pending sales were 67, up 3%. Active listings fell to 308 from 357 in October but remain 48% above last year."
     ],
     "watch": "Whether sale-to-original-list climbs back above 97% and days on market shorten when new listings return in January",
-    "jun_memo": "Federal Way slowed noticeably in November. Median days on market reached 48, more than double October's 23, and homes sold at 95.0% of their original list price. Inventory is also 48% above last year, so the signals that were mixed through last month now lean toward buyers.\n\nActual sales haven't weakened much, though. Closed sales were 60, close to last year (down 3.2%), and pending sales were actually up 3.1%. Price per square foot is also holding around last year's level. That's in line with the company briefing's view that King County buyers remain active.\n\nSo I see a market where buyers have more choice, but homes priced right are still selling. Rather than expecting a large discount simply because more homes are available, it's important to see whether a home's price makes sense compared with nearby sales."
+    "jun_memo": "Federal Way slowed down a lot in November. Homes took 48 days to sell, more than double October's 23.\n\nBut the number of sales held up. There were 60 closed sales and 67 pending, both close to last November. Price per square foot is also about where it was a year ago.\n\nMy read is that homes that had been sitting finally sold, and that stretched the timeline. I wouldn't count on a big discount just because there are more homes for sale. Start by checking whether the price lines up with what has sold nearby recently."
    },
    "Maple-Valley": {
     "label": "Clearly leaning toward buyers",
     "tag": "Buyers (strong)",
-    "sub": "The Sep–Nov median sale price is 5.5% above last year",
+    "sub": "The Sep–Nov median sale price is about 6% above last year",
     "read": [
-     "Months of inventory is 3.0, 50% above the usual level for this time of year (2.0). That is down from 3.8 in October.",
-     "The median home took 39 days to sell, longer than the usual 30, and sold at 95.2% of its original list price, below the usual 97.4%.",
-     "The Sep–Nov median sale price was $770K, up 5.5% from the same period last year, while price per square foot rose 1.1%.",
+     "Months of inventory is about 3 months, 50% above the usual level for this time of year (about 2 months). That is down from about 4 months in October.",
+     "The median home took 39 days to sell, longer than the usual 30, and sold for about 95% of its original list price, compared with about 97% in a typical year.",
+     "The Sep–Nov median sale price was $770K, up nearly 6% from the same period last year. Price per square foot rose 1%.",
      "Closed sales in November were 29, up 7% from last November, and pending sales were 27, down 16%. Active listings fell to 110 from 137 in October but remain 72% above last year. Sales counts are small, so monthly figures can swing widely."
     ],
     "watch": "Sales counts are small, so December may swing; watch whether the 3-month price gain holds",
-    "jun_memo": ""
+    "jun_memo": "Prices are up in Maple Valley. The median sale price for September through November was more than 5% above last year, the biggest gain among the 14 cities on this page.\n\nI wouldn't put too much weight on that number. It's a small market, with only 29 sales in November, so a few higher-priced sales can pull the median up. Inventory is 110, well above the 64 last November. I follow Maple Valley because I watch South King County closely, and I don't think one number showing higher prices is a reason to rush."
    },
    "Everett": {
     "label": "Mixed signals",
     "tag": "Mixed",
     "sub": "Inventory is high, but selling time and price ratio are near normal",
     "read": [
-     "Months of inventory is 3.8, 50% above the usual level for this time of year (2.5). That is down from 4.1 in October.",
-     "The median home took 19 days to sell, close to the usual 20, and sold at 97.7% of its original list price, close to the usual 98.0%.",
-     "The Sep–Nov median sale price was $565K, down 11.0% from the same period last year, while price per square foot fell 2.2%.",
+     "Months of inventory is about 4 months, 50% above the usual level for this time of year (about 2 and a half months). That is down from about 4 months in October.",
+     "The median home took 19 days to sell, close to the usual 20, and sold for about 98% of its original list price, about the same as usual.",
+     "The Sep–Nov median sale price was $565K, down 11% from the same period last year. Price per square foot fell just over 2%.",
      "Closed sales in November were 93, down 28% from last November, and pending sales were 84, down 21%. Active listings fell to 482 from 530 in October but remain 23% above last year."
     ],
     "watch": "Whether months of inventory returns toward normal, and whether the 11% year-over-year price decline continues",
-    "jun_memo": ""
+    "jun_memo": "Everett is the only one of the 17 areas on this page with mixed signals this month. There are more homes for sale than last year, but the ones that sold went quickly and close to their asking price. Homes sold at nearly 98% of their original list price, the highest of the 14 cities, and took 19 days to sell, compared with 24 last November.\n\nOn the other hand, the median sale price for September through November is 11% below last year. Price per square foot is down only about 2%, so part of that may be smaller or lower-priced homes making up more of the sales. Priced right, homes in Everett still sell fast."
    },
    "Lynnwood": {
     "label": "Clearly leaning toward buyers",
     "tag": "Buyers (strong)",
-    "sub": "Pending sales rose from last year, but sale-to-original-list dropped to 95.1%",
+    "sub": "Pending sales rose from last year, but sale-to-original-list dropped to about 95%",
     "read": [
-     "Months of inventory is 3.9, 75% above the usual level for this time of year (2.2). That is down from 4.2 in October.",
-     "The median home took 19 days to sell, longer than the usual 16, and sold at 95.1% of its original list price, below the usual 98.3%.",
-     "The Sep–Nov median sale price was $665K, down 2.2% from the same period last year, while price per square foot fell 7.9%.",
+     "Months of inventory is about 4 months, 75% above the usual level for this time of year (about 2 months). That is down from about 4 months in October.",
+     "The median home took 19 days to sell, longer than the usual 16, and sold for about 95% of its original list price, compared with about 98% in a typical year.",
+     "The Sep–Nov median sale price was $665K, down just over 2% from the same period last year. Price per square foot fell 8%.",
      "Closed sales in November were 55, down 34% from last November, and pending sales were 81, up 27%. Active listings fell to 333 from 370 in October but remain 62% above last year."
     ],
     "watch": "Whether rising pending sales turn into December closings, and whether sale-to-original-list recovers above 97%",
-    "jun_memo": "Lynnwood shifted a bit in November. In October, homes sold for more than 98% of their original list price, but in November that fell to 95.1%. New listings more than doubled from last November to 120, and I think the wider selection gave buyers more leverage.\n\nBuyer interest is holding up, though. November pending sales were 81, up 27% from last year and higher than October. Median days on market was 19, the same as last year. That fits the company briefing's view of Snohomish as a relatively more affordable market.\n\nIt's too early to draw a firm conclusion, but I wonder whether the easier commute made possible by light rail is part of that interest. I'll be watching whether the rise in pending sales turns into December closings and whether the sale-to-list ratio climbs back."
+    "jun_memo": "Contracts picked up noticeably in Lynnwood in November. There were 81 pending sales, up 27% from 64 last November, the biggest increase among the 14 cities on this page.\n\nIt got tougher for sellers, though. New listings came in at 120, more than double last November. Through October, homes here were selling close to their original list price, but in November that slipped to 95%.\n\nThe company briefing didn't cover Lynnwood specifically, but its point about Snohomish being a more affordable market fits Lynnwood well. I keep wondering whether the easier light rail commute is part of why buyers are looking here. I'll be watching whether those pending sales turn into December closings."
    },
    "Bothell": {
     "label": "Clearly leaning toward buyers",
     "tag": "Buyers (strong)",
-    "sub": "Sales fell to about half of last year; sale-to-original-list is 92.0%",
+    "sub": "Sales fell to about half of last year; sale-to-original-list is about 92%",
     "read": [
-     "Months of inventory is 4.2, 84% above the usual level for this time of year (2.3). That is down from 4.9 in October.",
-     "The median home took 33 days to sell, longer than the usual 14, and sold at 92.0% of its original list price, below the usual 99.0%.",
-     "The Sep–Nov median sale price was $885K, down 10.3% from the same period last year, while price per square foot fell 10.8%.",
+     "Months of inventory is about 4 months, 84% above the usual level for this time of year (about 2 and a half months). That is down from about 5 months in October.",
+     "The median home took 33 days to sell, longer than the usual 14, and sold for about 92% of its original list price, compared with about 99% in a typical year.",
+     "The Sep–Nov median sale price was $885K, down just over 10% from the same period last year. Price per square foot fell nearly 11%.",
      "Closed sales in November were 56, down 49% from last November, and pending sales were 71, down 42%. Active listings fell to 453 from 549 in October but remain 36% above last year."
     ],
     "watch": "Whether the 92% sale-to-original-list ratio is a one-month blip or continues in December",
-    "jun_memo": ""
+    "jun_memo": "Bothell had the weakest November of the 14 cities on this page. Closed sales were 56, about half of the 109 last November, and pending sales were down 42%.\n\nHomes that did sell went for 92% of their original list price. A year ago that figure was nearly 99%.\n\nBothell didn't come up in the company briefing. One month can be unusually bad, and I want to see December before drawing conclusions. Still, if you're looking in Bothell right now, it's a good time to push on price."
    },
    "Tacoma": {
     "label": "Clearly leaning toward buyers",
     "tag": "Buyers (strong)",
     "sub": "Prices held near last year's level, but days on market rose to 37",
     "read": [
-     "Months of inventory is 3.6, 22% above the usual level for this time of year (2.9). That is down from 3.8 in October.",
-     "The median home took 37 days to sell, longer than the usual 18, and sold at 96.3% of its original list price, below the usual 98.8%.",
-     "The Sep–Nov median sale price was $489K, up 0.8% from the same period last year, while price per square foot fell 5.3%.",
+     "Months of inventory is about 3 and a half months, 22% above the usual level for this time of year (about 3 months). That is down from about 4 months in October.",
+     "The median home took 37 days to sell, longer than the usual 18, and sold for about 96% of its original list price, compared with about 99% in a typical year.",
+     "The Sep–Nov median sale price was $489K, up nearly 1% from the same period last year. Price per square foot fell just over 5%.",
      "Closed sales in November were 180, down 27% from last November, and pending sales were 222, down 6%. Active listings fell to 973 from 1,064 in October but remain 22% above last year."
     ],
     "watch": "Whether sale-to-original-list climbs back above 97% and days on market shorten when new listings return in January",
-    "jun_memo": "Tacoma is another area I'm continuing to watch. The Sep–Nov median sale price was about $489K, 0.8% above last year, so prices are holding. That's in line with the company briefing's view that Pierce prices are rising from last year.\n\nNovember looked different from October in some ways, though. New listings were down from last year in October, but in November they were up 21%. Median days on market also rose to 37 from 25 a year ago. Still, inventory fell 9% from October, and pending sales were close to last year (down 5.5%).\n\nIt's too early to say home prices are rising across the board. But if transactions hold around their current level and inventory doesn't grow further, I think prices may continue to hold around today's levels rather than see another substantial adjustment."
+    "jun_memo": "Tacoma is another area I keep watching, and its median sale price is holding at last year's level. For September through November it was about $489K, nearly 1% above last year. The company briefing didn't talk about Tacoma by name, but that fits what it said about Pierce prices being higher than last year. Still, price per square foot is down about 5%, so it's too early to say prices are rising.\n\nThe pace has slowed. Homes took 37 days to sell, up from 25 last November. New listings, which were running below last year in October, came in 21% above last year in November.\n\nEven so, pending sales held steady at 222, compared with 226 in October. If contracts keep up at this pace and inventory doesn't pile up further, I think prices can hold around today's level."
    }
   },
-  "overview": "November's NWMLS numbers point to a market where buyers still have choices and room to negotiate. Inventory in all three counties is higher than last November (King up 26%, Snohomish up 42%, Pierce up 16%), and homes are selling further below their original list prices than a year ago. Of the 17 areas on this page, 16 lean toward buyers, and only Everett shows mixed signals.\n\nCompared with October, though, the mood is shifting a little. King County inventory fell 16% from October, and Snohomish and Pierce were down 13% and 11%. King County new listings came in 47% below October, and many sellers pulled their homes ahead of the year-end. The company briefing also pointed to more withdrawals and price reductions at year-end, but read many of them as temporary withdrawals by sellers planning to relist in January, not a sign that the market is breaking down. I see it the same way.\n\nThe briefing also noted that new listings are declining less than in past years, and King County's November new listings were nearly the same as last November (up 1.6%). I read that as a sign that sellers haven't left the market all at once.\n\nOn the Eastside, the company briefing described shrinking inventory and prices holding up. November's NWMLS numbers also show inventory falling: Bellevue went from 727 listings in July to 552 in November, and Sammamish from 321 to 189. Compared with last November, though, Bellevue still has 55% more listings and Sammamish 95% more, and Sep–Nov median sale prices in Bellevue, Kirkland, Redmond and Sammamish were all 7–10% below last year. The company's figures and this page's numbers are measured differently, so it helps to compare the direction. Falling inventory is a welcome sign, but I think it's too early to say prices are holding. Issaquah stands apart, with pending sales up 12.5% from last year.\n\nSouth King County and Pierce County, which I've been watching closely, slowed in November. Median days on market rose to 42 in Kent and 48 in Federal Way, and Pierce County reached 39 days, up from 32 last November. The company briefing saw Pierce prices and sales rising from last year. In November's numbers, the median sale price held at last year's level (up 0.5%), but closed sales fell 15%. Prices are holding, but I want to see whether sales catch up. Maple Valley's Sep–Nov median sale price was 5.5% above last year, but with relatively few sales there, I'm reading it cautiously.\n\nFor Snohomish, the company briefing said prices are holding in the 2023 range rather than falling back to 2019 levels as some feared, making it a relatively more affordable market. The NWMLS numbers agree: November's median sale price was about $672K, close to November 2023 (about $679K). Sales were down 29% from last year, but Lynnwood's pending sales rose 27%. Everett still has plenty of inventory, yet homes there sold at 97.7% of original list price, the highest of any city this month.\n\nSeattle homes sold more slowly than in October. Median days on market rose from 12 to 20, and the sale-to-original-list ratio slipped from 98.4% to 97.6%. Still, only Everett sold closer to original list price, so I still see Seattle as a market where buyers move on homes with the right price and condition.\n\nAs I mentioned in the Thanksgiving week update, buyers stayed more active than expected through the holiday. With sellers listing very few homes right now, buyers may compete for the good ones that do come up.\n\nHomes pulled at year-end are likely to come back in January. If you're buying, check a home's earlier list price and total time on the market, even when it looks like a new listing. It will help when you negotiate. If you're selling, as I always say, your starting price matters most. If you plan to relist in January, it's worth preparing now based on competing listings and recent sales.\n\nI also want to look beyond the number of people moving in or out and consider incoming households' incomes and purchasing power."
+  "overview": "Inventory fell from October in all three counties in November. But homes took longer to sell and sold further below their original list prices, so the market tilted further toward buyers. Of the 17 areas on this page, 16 lean toward buyers, and only Everett shows mixed signals. A lot of sellers pulled their listings for the holidays, so I think we'll get the real read in January when those homes come back.\n\nThis came up in the company briefing too. More sellers are withdrawing listings or cutting prices at year-end, but the briefing saw many of those as temporary pulls by sellers who plan to relist in January, and didn't read it as a market breaking down. In King County, more listings were canceled or expired over the four weeks of November than came on as new. The briefing also said new listings fell less than they usually do at year-end, and King County's November new listings came in about even with last November.\n\nThe Eastside is where the briefing and this page's numbers don't line up. The briefing described Bellevue and Kirkland as having fewer listings than last year and prices holding up. On this page's NWMLS numbers, combined inventory for Bellevue, Kirkland, Redmond, Sammamish and Issaquah is down 17% from October but still 53% above last November. Median sale prices for September through November are roughly 7% to 10% below last year in all of them except Issaquah. The briefing may be using a different area or measure. For now, I think it's too early to say Eastside prices are holding.\n\nI keep watching South King County and Pierce County, and both slowed down in November. Homes in Kent, Federal Way and Pierce County all took longer to sell than a year ago. Even so, Pierce's median sale price was slightly above last November, so prices there are holding. Snohomish is holding around its 2023 price level, as the briefing said, and Lynnwood's pending sales were up 27% from last year.\n\nSellers, I say this all the time, but your starting price matters most, especially if you plan to relist in January. Buyers, when a home shows up as new in January, check what it was listed for before and how long it sat on the market. For the month as a whole, pending sales were below last year in all three counties. But as I wrote in my Thanksgiving week update, buyers kept writing offers through the holiday, and pendings that week didn't drop as much as they usually do. Good homes are still going fast.\n\nGoing forward, I also want to look at the incomes and real buying power of the people moving into the area.",
+  "overview_title": "November: fewer listings, but the market tilted further toward buyers"
  },
- "overview": "11월 NWMLS 숫자를 보면 바이어에게 선택권과 협상 여지가 있는 시장이 이어지고 있습니다. 세 카운티 모두 매물이 작년 11월보다 많고(킹 26%, 스노호미시 42%, 피어스 16%), 처음 내놓은 가격 대비 거래가도 작년보다 낮아졌어요. 이 페이지에서 보는 17개 지역 가운데 16곳이 바이어 쪽으로 기울었고, 에버렛만 신호가 엇갈렸습니다.\n\n그래도 10월과 비교하면 분위기가 조금 달라졌습니다. 킹카운티 매물은 10월보다 16% 줄었고, 스노호미시와 피어스도 각각 13%, 11% 줄었어요. 킹카운티는 신규 매물이 10월보다 47% 적게 나왔고, 연말을 앞두고 매물을 거두는 셀러도 많았습니다. 회사 브리핑에서도 연말에 매물 철회와 가격 인하가 늘고 있지만, 시장이 무너지는 것이라기보다 1월에 다시 내놓으려는 일시적인 철회가 많다고 봤어요. 저도 같은 생각입니다.\n\n회사 브리핑에서는 올해 신규 매물 감소 폭이 예년보다 완만하다고도 짚었는데요, 11월 킹카운티 신규 매물도 작년 11월과 거의 같았습니다(1.6% 증가). 셀러들이 한꺼번에 시장을 떠난 것은 아니라고 보고 있어요.\n\n이스트사이드는 회사 브리핑에서 매물이 줄고 가격도 잘 버틴다고 봤습니다. 11월 NWMLS 숫자로도 매물은 줄고 있어요. 벨뷰는 7월 727채에서 11월 552채로, 사마미시는 321채에서 189채로 줄었습니다. 다만 작년 11월과 비교하면 아직 벨뷰는 55%, 사마미시는 95% 많고, 9~11월 중간 거래가도 벨뷰·커클랜드·레드몬드·사마미시 모두 작년보다 7~10% 낮았어요. 회사 자료와 이 페이지의 수치는 기준이 달라서 방향을 함께 보시면 좋겠습니다. 매물이 줄고 있는 건 반가운 신호지만, 가격이 버틴다고 말하기는 아직 이르다고 봅니다. 이사콰는 펜딩이 작년보다 12.5% 늘어서 조금 다른 흐름이에요.\n\n계속 주목하고 있는 사우스 킹카운티와 피어스카운티는 11월에 팔리는 속도가 느려졌습니다. 판매 소요일이 켄트 42일, 페더럴웨이 48일로 늘었고, 피어스카운티도 39일로 작년 11월(32일)보다 길어졌어요. 회사 브리핑에서는 피어스의 거래가와 거래량이 작년보다 오르는 흐름이라고 봤는데, 11월 숫자로는 중간 거래가가 작년 수준(0.5% 상승)을 지킨 반면 거래 완료는 15% 줄었습니다. 가격은 버티고 있지만 거래가 따라오는지는 조금 더 지켜봐야겠어요. 메이플밸리의 9~11월 중간 거래가는 작년보다 5.5% 높았지만, 거래가 많지 않은 곳이라 조심스럽게 보고 있습니다.\n\n스노호미시는 회사 브리핑에서 2019년 수준까지 떨어질 거라는 걱정과 달리 2023년 가격대를 지키고 있고, 구매 부담이 상대적으로 덜한 시장이라고 봤어요. NWMLS 숫자로도 11월 중간 거래가가 약 67만 2천 달러로 2023년 11월(약 67만 9천 달러)과 비슷합니다. 거래는 작년보다 29% 줄었지만, 린우드는 펜딩이 작년보다 27% 늘었어요. 에버렛은 매물이 많은데도 처음 가격의 97.7%에 거래돼, 이번 달 도시들 가운데 가장 높았습니다.\n\n시애틀은 10월보다 천천히 팔렸습니다. 판매 소요일 중간값이 12일에서 20일로 늘었고, 처음 내놓은 가격 대비 거래가도 98.4%에서 97.6%로 내려왔어요. 그래도 에버렛 다음으로 처음 가격에 가깝게 거래된 곳이라, 가격과 상태가 맞는 집에는 바이어가 움직이는 시장이라는 생각은 그대로입니다.\n\n땡스기빙 주간 업데이트에서 말씀드린 것처럼, 연휴에도 바이어들은 생각보다 활발했습니다. 셀러분들이 매물을 거의 안 내놓고 계신 지금은, 새로 나오는 좋은 집에 바이어가 몰릴 수 있어요.\n\n1월이 되면 연말에 거둬들였던 집들이 다시 나올 가능성이 큽니다. 바이어분들은 새로 나온 집이라도 이전 리스팅 가격과 전체 판매 기간을 함께 확인해 보시면 협상할 때 도움이 되겠습니다. 셀러분들께는 늘 말씀드리지만 처음 가격을 어떻게 정하느냐가 가장 중요합니다. 1월에 다시 내놓으실 계획이라면 지금 경쟁 매물과 최근 거래가를 보면서 미리 준비해 두시는 게 좋겠어요.\n\n앞으로는 전입·전출 인원뿐 아니라, 지역에 들어오는 가구의 소득과 실제 구매 여력도 함께 살펴보고 싶습니다."
+ "overview": "11월에는 세 카운티 모두 매물이 10월보다 줄었습니다. 그런데 집이 팔리는 데는 더 오래 걸리고 처음 가격에서 더 많이 깎여서, 시장은 바이어 쪽으로 더 기울었습니다. 이 페이지에서 보는 17개 지역 중 16곳이 바이어 쪽이고, 에버렛만 신호가 엇갈립니다. 연말이라 매물을 거둔 셀러분들이 많아서, 진짜 분위기는 그 집들이 다시 나오는 1월에 보일 것 같습니다.\n\n회사 브리핑에서도 같은 얘기가 나왔습니다. 연말에 매물을 거두거나 가격을 내리는 셀러가 늘었는데, 1월에 다시 내놓으려고 잠깐 내린 집이 많아서 시장이 무너지는 신호로 보지는 않는다고 했습니다. 실제로 킹카운티는 11월 4주 동안 취소되거나 익스파이어된 리스팅이 새로 나온 리스팅보다 많았습니다. 신규 리스팅은 예년 연말보다 덜 줄었다고도 했는데, 킹카운티 11월 신규 리스팅은 작년 11월과 거의 같았습니다.\n\nEastside는 브리핑과 이 페이지 숫자가 좀 다릅니다. 브리핑에서는 벨뷰와 커클랜드 쪽 매물이 작년보다 줄고 가격도 버틴다고 봤습니다. 이 페이지의 NWMLS 숫자로는 벨뷰, 커클랜드, 레드몬드, 사마미시, 이사콰 다섯 곳의 매물이 10월보다 17% 줄긴 했지만 작년 11월보다는 53% 많습니다. 9~11월 중간 거래가도 이사콰만 빼고 작년보다 7~10% 정도 낮습니다. 브리핑이 보는 지역 범위나 기준이 달라서 생긴 차이 같은데, 저는 가격이 버틴다고 하기엔 아직 이르다고 봅니다.\n\n계속 보고 있는 사우스 킹카운티와 피어스는 11월에 팔리는 속도가 느려졌습니다. 켄트, 페더럴웨이, 피어스카운티 모두 팔리기까지 걸린 기간이 작년 11월보다 길어졌습니다. 그래도 피어스 중간 거래가는 작년보다 조금 높아서 가격은 버티고 있습니다. 스노호미시도 브리핑에서 말한 대로 2023년 가격대를 지키고 있고, 린우드는 펜딩이 작년보다 27% 늘었습니다.\n\n셀러분들께는 늘 드리는 말씀이지만 처음 가격이 가장 중요합니다. 1월에 다시 내놓으실 계획이라면 더 그렇습니다. 바이어분들은 1월에 새로 나온 집을 보실 때 이전 리스팅 가격과 마켓에 있었던 기간도 같이 확인해 보세요. 11월 한 달로 보면 펜딩은 세 카운티 모두 작년보다 적었습니다. 그래도 땡스기빙 주간 글에 썼듯이 연휴에도 바이어들이 생각보다 꾸준히 오퍼를 넣어서, 그 주 펜딩이 예년만큼 줄지 않았습니다. 좋은 집은 지금도 금방 나갑니다.\n\n앞으로는 이 지역으로 이사 오는 분들의 소득과 실제 구매 여력도 같이 살펴보려고 합니다.",
+ "overview_title": "11월, 매물은 줄었는데 바이어 쪽으로 더 기울었습니다"
 }
