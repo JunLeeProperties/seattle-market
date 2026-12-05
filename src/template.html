@@ -301,6 +301,16 @@ h2,h3,.vbig,.vsub{word-break:keep-all}
 .wr small{font-size:11.5px}
 /* 15. 휴대폰 가독성 (12/4 Jun): 의견 상자 한 겹, 보조 글씨 13px 이상, 그래프 3개 먼저 */
 .chmore{display:none}
+.kkm{display:none}
+@media(max-width:600px){
+ .top img{width:92px!important;max-width:26%!important}
+ .lang button{font-size:10.5px!important;padding:6px 6px!important}
+ .top .cta{font-size:11.5px!important;padding:8px 8px!important}
+ .kkm{display:flex;flex-direction:column;align-items:center;justify-content:center;margin-left:auto;padding:4px 11px;border-radius:999px;background:#fee500;color:#191919;text-decoration:none;line-height:1.15;white-space:nowrap}
+ .kkm small{font-size:9.5px;font-weight:600;opacity:.8}
+ .kkm b{font-size:12px;font-weight:800}
+ .lang{margin-left:0!important}
+}
 .top nav .kknav{display:inline-flex;align-items:center;padding:4px 12px;margin:-4px 0;border-radius:999px;background:#fee500;color:#191919;font-weight:700}
 .top nav .kknav:hover{background:#f5d800;color:#191919}
 .wm{font-size:11px;font-weight:700;fill:#1f4d3a;opacity:.3;pointer-events:none}
@@ -385,6 +395,7 @@ html.rvon .rv.in{opacity:1;transform:none;transition:opacity .6s var(--ease),tra
 <header class="top"><div class="wrap">
   <img src="data:image/png;base64,__LOGO__" alt="Jun Lee Properties">
   <nav aria-label="페이지 내 이동"><a class="kk kknav" href="#" target="_blank" rel="noopener" data-en="KakaoTalk group">카톡 단톡방</a><a href="#weekly" data-en="Weekly">주간</a><a href="#monthly" data-en="Monthly">월간</a><a href="#market" data-en="Market">시장 현황</a><a href="#jun" data-en="Analysis">분석과 의견</a><a href="#trend" data-en="Trends">트렌드</a><a href="#compare" data-en="Compare">도시 비교</a></nav>
+  <a class="kk kkm" href="#" target="_blank" rel="noopener" data-en="<small>Weekly updates</small><b>KakaoTalk</b>"><small>매주 시장 정보</small><b>카톡 단톡방</b></a>
   <div class="lang" role="group" aria-label="Language"><button type="button" data-lang="ko">한국어</button><button type="button" data-lang="en">EN</button></div>
   <a class="cta" href="#contact" data-en="Contact">상담 문의</a>
 </div></header>
