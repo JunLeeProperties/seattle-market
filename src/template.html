@@ -301,6 +301,9 @@ h2,h3,.vbig,.vsub{word-break:keep-all}
 .wr small{font-size:11.5px}
 /* 15. 휴대폰 가독성 (12/4 Jun): 의견 상자 한 겹, 보조 글씨 13px 이상, 그래프 3개 먼저 */
 .chmore{display:none}
+.kkbar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 14px;margin-top:18px;padding:14px 18px;background:#fee500;color:#191919;text-decoration:none;border-radius:4px;word-break:keep-all}
+.kkbar b{font-size:15px;font-weight:800}.kkbar span{font-size:14px;font-weight:700}
+.kkbar:hover{filter:brightness(.97)}
 .wm{font-size:11px;font-weight:700;fill:#1f4d3a;opacity:.3;pointer-events:none}
 footer .copy{color:var(--ink);word-break:keep-all}
 .wkmini,.wkopen,.hero p{word-break:keep-all}
@@ -413,6 +416,7 @@ html.rvon .rv.in{opacity:1;transform:none;transition:opacity .6s var(--ease),tra
       <h3 id="wk-brief-title"></h3>
       <div class="wkbrief-body" id="wk-brief-body"></div>
       <p class="wkbrief-source" id="wk-brief-source"></p>
+      <a class="kkbar kk" href="#" target="_blank" rel="noopener" data-en="<b>Get this update every week on KakaoTalk</b><span>Join the group chat →</span>"><b>매주 이 소식을 카톡으로 받아보세요</b><span>단톡방 참여하기 →</span></a>
     </article>
   </section>
 
@@ -490,6 +494,7 @@ html.rvon .rv.in{opacity:1;transform:none;transition:opacity .6s var(--ease),tra
     <div class="clist">
       <div><span>PHONE · TEXT</span><a href="tel:+14257669692">425.766.9692</a></div>
       <div><span>EMAIL</span><a href="mailto:junlee@realestate-junlee.com?subject=%EB%A7%88%EC%BC%93%20%EB%A6%AC%ED%8F%AC%ED%8A%B8%20%EC%9A%94%EC%B2%AD">junlee@realestate-junlee.com</a></div>
+      <div class="kk"><span>KAKAOTALK</span><a class="kklink" href="#" target="_blank" rel="noopener" data-en="Join the group chat">단톡방 참여하기</a></div>
       <div><span>WEBSITE</span><a href="https://www.junleeproperties.com">junleeproperties.com</a></div>
       <div><span>JUN LEE</span><b>Real Estate Broker · Compass</b></div>
     </div>
@@ -738,6 +743,9 @@ const wkFlip=()=>{WKOPEN=!WKOPEN;try{localStorage.setItem('wkopen',WKOPEN?'1':'0
 $('wk-tog').addEventListener('click',wkFlip);$('wk-open').addEventListener('click',wkFlip);$('wk-mini').addEventListener('click',wkFlip);
 renderWeekly();
 renderMonthly();
+// 카톡 단톡방 링크: 비어 있으면 버튼을 숨김
+const KAKAO='';
+document.querySelectorAll('.kk').forEach(e=>{if(!KAKAO){e.remove();return}(e.matches('a')?e:e.querySelector('a')).href=KAKAO});
 // 13. 움직임: 사용자가 직접 바꿀 때와 처음 화면에 들어올 때만. 숫자는 처음부터 최종 값.
 var RM=matchMedia('(prefers-reduced-motion:reduce)').matches, IOK='IntersectionObserver' in window;
 function playSwap(){if(RM)return;['market','jun'].forEach(id=>{const e=$(id);e.classList.remove('swap');void e.offsetWidth;e.classList.add('swap');clearTimeout(e._sw);e._sw=setTimeout(()=>e.classList.remove('swap'),700)});drawCharts()}
