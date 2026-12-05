@@ -301,6 +301,7 @@ h2,h3,.vbig,.vsub{word-break:keep-all}
 .wr small{font-size:11.5px}
 /* 15. 휴대폰 가독성 (12/4 Jun): 의견 상자 한 겹, 보조 글씨 13px 이상, 그래프 3개 먼저 */
 .chmore{display:none}
+.wkmini,.wkopen,.hero p{word-break:keep-all}
 @media(max-width:600px){
  .wrap{padding:0 18px}
  .two{gap:18px}
@@ -399,7 +400,7 @@ html.rvon .rv.in{opacity:1;transform:none;transition:opacity .6s var(--ease),tra
       <button type="button" class="wktog" id="wk-tog" aria-expanded="true" aria-controls="wk-grid wk-brief"><span id="wk-togl">접기</span><i>▾</i></button>
     </div>
     <p class="wkmini" id="wk-mini"></p>
-    <button type="button" class="wkopen" id="wk-open" aria-controls="wk-grid wk-brief"><span><b data-en="Open this week&#39;s report">이번 주 주간 리포트 펼쳐 보기</b><small data-en="New listings, pending and closed sales, price reductions, and canceled or expired listings by county, compared with last week">카운티별 신규 매물, 펜딩, 거래 완료, 가격 인하, 취소와 만료를 지난주와 비교</small></span><i>▾</i></button>
+    <button type="button" class="wkopen" id="wk-open" aria-controls="wk-grid wk-brief"><span><b data-en="Open this week&#39;s report">이번 주 주간 리포트 펼쳐보기</b><small data-en="New listings, pending and closed sales, price reductions, and canceled or expired listings by county, compared with last week">카운티별 신규 매물, 펜딩, 거래 완료, 가격 인하, 취소와 만료를 지난주와 비교</small></span><i>▾</i></button>
     <p class="wknote" data-en="Activity by county for the week · Change vs. last week · Source: NWMLS · New listings: Active only (First Look and Back On Market excluded) · Canceled includes expired">카운티별 한 주 동안의 거래 활동 · 증감은 지난주 대비 · 출처 NWMLS · 신규 매물은 Active 기준 (First Look, Back On Market 제외) · 취소에는 만료 매물 포함</p>
     <div class="wkgrid" id="wk-grid"></div>
     <article class="wkbrief" id="wk-brief" aria-labelledby="wk-brief-title">
