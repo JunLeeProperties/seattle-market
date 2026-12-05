@@ -759,7 +759,7 @@ $('wk-tog').addEventListener('click',wkFlip);$('wk-open').addEventListener('clic
 renderWeekly();
 renderMonthly();
 // 카톡 단톡방 링크: 비어 있으면 버튼을 숨김
-const KAKAO='';
+const KAKAO='https://open.kakao.com/o/gNkpiTVg';
 document.querySelectorAll('.kk').forEach(e=>{if(!KAKAO){e.remove();return}(e.matches('a')?e:e.querySelector('a')).href=KAKAO});
 // 13. 움직임: 사용자가 직접 바꿀 때와 처음 화면에 들어올 때만. 숫자는 처음부터 최종 값.
 var RM=matchMedia('(prefers-reduced-motion:reduce)').matches, IOK='IntersectionObserver' in window;
