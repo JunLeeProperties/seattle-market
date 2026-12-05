@@ -299,6 +299,22 @@ h2,h3,.vbig,.vsub{word-break:keep-all}
 .data-period,.wkbrief-source,.kpi span,.sfoot,.card h3 small,.wknote,.sub,footer,.pg em,td.cn small,th button,th{font-size:12px}
 .sr small{font-size:12px}
 .wr small{font-size:11.5px}
+/* 15. 휴대폰 가독성 (12/4 Jun): 의견 상자 한 겹, 보조 글씨 13px 이상, 그래프 3개 먼저 */
+.chmore{display:none}
+@media(max-width:600px){
+ .wrap{padding:0 18px}
+ .two{gap:18px}
+ .col{padding:20px 16px}
+ .col.jv{margin:0 -18px;padding:22px 20px;border:0}
+ .col.jv .memo{padding:0;border:0;background:transparent;font-size:16px;line-height:1.85}
+ .col.data li{font-size:15px}
+ .data-period,.kpi span,.kpi i,.sfoot,.card h3 small,.sub,footer,.pg em,td.cn small,.sr small,.hero .upd,.vname,.colh small,.wkopen small,.dwatch,.dwatch b,.jlead{font-size:13px}
+ .pill,.tag,td .chg{font-size:12.5px}
+ .charts{gap:0}
+ .charts .card+.card{margin-top:26px}
+ .charts:not(.all) .card:nth-child(n+4){height:0;margin:0;overflow:hidden;visibility:hidden}
+ .chmore{display:block;width:100%;margin-top:22px;padding:13px;border:1px solid var(--g);background:#fff;color:var(--g);font:inherit;font-size:15px;font-weight:700;min-height:48px}
+}
 </style>
 <style id="v2">
 /* v2: 휴대폰에서 답을 먼저, 차트 글씨, 지역 링크, PDF 링크 */
@@ -452,6 +468,7 @@ html.rvon .rv.in{opacity:1;transform:none;transition:opacity .6s var(--ease),tra
     </div>
     <p class="sub" id="samelg" style="margin:-4px 0 14px"></p>
     <div class="charts" id="charts"></div>
+    <button type="button" class="chmore" id="chmore" aria-controls="charts" aria-expanded="false">그래프 3개 더 펼쳐보기</button>
   </section>
 
   <section id="compare">
@@ -1380,7 +1397,10 @@ function renderCharts(){
   $('samelg').innerHTML=range>12?`<span style="display:inline-block;width:10px;height:10px;background:#e8a33d;margin-right:6px"></span>${T(`주황색은 해마다 ${mi}월 (같은 달끼리 비교)`,`Orange marks ${MON[mi-1]} of each year (same-month comparison)`)} · <span style="display:inline-block;width:10px;height:10px;background:#1f4d3a;margin:0 6px"></span>${T('최신 달','Latest month')}`:'';
   $('charts').innerHTML=defs.map((d,i)=>`<div class="card"><h3>${d[0]}<small>${d[1]}</small></h3><div id="ch${i}" data-label="${d[0]}"></div></div>`).join('');
   defs.forEach((d,i)=>chart($('ch'+i),d[2],d[3],d[4],d[5],d[6]));
+  chMore();
 }
+function chMore(){const o=$('charts').classList.contains('all'),b=$('chmore');b.textContent=o?T('그래프 접기','Show fewer charts'):T('그래프 3개 더 펼쳐보기','Show 3 more charts');b.setAttribute('aria-expanded',o)}
+$('chmore').addEventListener('click',()=>{const c=$('charts'),o=c.classList.toggle('all');chMore();if(!o)$('trend').scrollIntoView({block:'start'})});
 function renderJun(){
   const a=byId(cur), N=NA(cur)||{};
   $('j-title').textContent=T(`${a.ko}, 시장 분석과 현장에서 보는 Jun의 의견`,`${a.en}: Market Analysis & Jun's View`);
