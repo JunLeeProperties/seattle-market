@@ -11,7 +11,7 @@
 |---|---|
 | 라이브 웹페이지 | https://junleeproperties.github.io/seattle-market/ (영어: `?lang=en`) |
 | 저장소 | github.com/JunLeeProperties/seattle-market (GitHub Pages, main 브랜치 루트) |
-| 월간 PDF 리포트 (21쪽) | `report/YYYY-MM.pdf`. 10월호는 Claude Design 캔버스에서 편집(JunLee_Market_Report_2026-10_v2.pdf), 11월호부터는 저장소 밖 `compass/market-pulse-monthly/report-design/` 스크립트로 만듦 |
+| 월간 PDF 리포트 (21쪽, 12/4 중단) | `report/YYYY-MM.pdf`. 사이트 링크는 뺐고 `report/`는 메인으로 넘어감. 10월호는 Claude Design 캔버스에서 편집(JunLee_Market_Report_2026-10_v2.pdf), 11월호부터는 저장소 밖 `compass/market-pulse-monthly/report-design/` 스크립트로 만듦 |
 
 ## 파일 구조
 - `index.html` — 빌드 결과(직접 고치지 말 것). `src/build.py` 실행으로 생성
@@ -29,10 +29,11 @@
 
 ## 정기 업데이트
 - **매주**: Jun이 카운티별 주간 카드 이미지 3장(NWMLS)을 줌 → `src/weekly.json`에 한 주 추가 → `notes.json`의 `weekly`(+`en.weekly`) 문장 갱신 → 빌드·푸시. 증감율은 자동 계산. 카드의 %와 직접 계산이 다르면 Jun에게 확인 (11/2~9 피어스 가격인하 222 vs 카드 3%↓ 불일치 확인 대기 중)
-- **매월**: Jun이 NWMLS InfoSparks에 로그인 → 3개 카운티·14개 도시 지표 수집 (도시 가격은 calc=roll3 msp·mpsf) → `src/data.json` 갱신 → 17개 지역 분석 문장 재작성 → 빌드·푸시, PDF 리포트도 새로 제작
+- **매월**: Jun이 NWMLS InfoSparks에 로그인 → 3개 카운티·14개 도시 지표 수집 (도시 가격은 calc=roll3 msp·mpsf) → `src/data.json` 갱신 → 17개 지역 분석 문장 재작성 → 빌드·푸시 (PDF 리포트는 12/4부터 안 만듦)
   - 다음 달 할 일: 시애틀은 단독주택/콘도를 나눠 받아 "콘도 재고" 가설 확인
 
-## 마켓 리포트 PDF + QR
+## 마켓 리포트 PDF + QR (12/4 중단)
+- 12/4 Jun: "마켓리포트 이제 빼자, 마켓펄스로 충분할 것 같아." 사이트 맨 위 PDF 버튼과 연락 칸의 PDF 문구를 뺌. `report/`는 예전 QR이 깨지지 않게 메인 페이지로 넘어가는 페이지로 바꿈. 지난 PDF 파일(2026-10, 2026-11)은 저장소에 남아 있음. 아래는 예전 방식 기록.
 - QR → https://junleeproperties.github.io/seattle-market/report/ (고정 주소, QR 재인쇄 불필요)
 - 매달: `report/YYYY-MM.pdf` 추가 → `report/reports.json`에 `{"file":"YYYY-MM.pdf","ym":"YYYY-MM","pages":N}` 한 줄 추가 → 푸시. 최신 달이 자동으로 맨 위, 나머지는 '지난 리포트'로 쌓임
 - PDF 만들기(11월호부터): `make_report.py`가 지난달 디자인 파일을 틀로 숫자·표·그래프만 새 달 NWMLS 원자료로 다시 채움 → `dc2print.py` + Chrome 인쇄 → `check_report.py`가 PDF 글자와 그래프 좌표를 원자료와 따로 계산해 대조. 문구·디자인은 그대로.
